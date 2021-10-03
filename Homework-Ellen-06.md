@@ -1,0 +1,1 @@
+ICM Section 06 • Meeting Thursdays 9:10AM - 11:40AM ET in Room 408
