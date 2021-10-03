@@ -1,0 +1,1 @@
+ICM Section 07 • Meeting Mondays 12:20PM - 2:50PM ET in Room 410
