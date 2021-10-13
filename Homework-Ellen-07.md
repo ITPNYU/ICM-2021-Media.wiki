@@ -1,7 +1,7 @@
 ICM Section 07 • Meeting Mondays 12:20PM - 2:50PM ET in Room 410
 
-- [Contact Ellen]()
-- [About Our Course]()
+- [Contact Ellen](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-07#contact-ellen)
+- [About Our Course](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-07#about-our-course)
 - Week 8 • Nov 1 • Images
 - Week 9 • Nov 8 • Video
 - Week 10 • Nov 15 • Sound Analysis and Visualization
