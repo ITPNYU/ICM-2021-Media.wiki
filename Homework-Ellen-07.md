@@ -45,7 +45,7 @@ All assignments are expected to be submitted by the stated deadline, and you sho
 A big part of learning at ITP is learning from each other. Share your work and in return you'll see everyone else's!
 
 - **Weekly Practice Questions.** Unless otherwise stated, there are questions (linked below) to practice the topics introduced in this course. You are expected to add links to your p5 sketches directly to our weekly exercise documents.* 
-- <strong>Weekly Creative Exercise and Blog Post.\**</strong> Each week there is an open-ended, freestyle creative exercise to apply the concepts that we practice. You are expected to document your work online with a short blog post and add links to your posts in our weekly exercise documents (linked below). **Include a link to your p5 sketch in your blog post**, and here are some guiding questions if you are not sure what to write about:
+- <strong>Weekly Creative Exercise and Blog Post.\**</strong> Each week there is an open-ended, freestyle creative exercise to apply the concepts that we practice. You are expected to document your work online with a blog post and add links to your posts in our weekly exercise documents (linked below). **Include a link to your p5 sketch in your blog post**, and here are some guiding questions if you are not sure what to write about:
   - What did you originally intend to create?
   - Narrate the process of creating your sketch.
   - What resources and examples did you draw on to create your sketch? 
