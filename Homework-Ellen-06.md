@@ -2,7 +2,7 @@ ICM Section 06 • Meeting Thursdays 9:10AM - 11:40AM ET in Room 408
 
 - [Contact Ellen](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-06#contact-ellen)
 - [About Our Course](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-06#about-our-course)
-- Week 8 • Oct 21 • Images
+- [Week 8 • Oct 21 • Images](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-06#week-8--oct-21--images)
 - Week 9 • Oct 28 • Video
 - Week 10 • Nov 4 • Sound Analysis and Visualization
 - Week 11 • Nov 11 • Sound Synthesis
@@ -73,4 +73,32 @@ A big part of learning at ITP is learning from each other. Share your work and i
 ---
 
 ## Week 8 • Oct 21 • Images
-TBA!
+**In class:**
+- Welcome new students!
+- Overview of ICM Media course
+- Image file basics
+- Objects of images / pixel regions
+- Pixel by pixel manipulation
+- Related projects
+
+**Examples:**
+- Syllabus resources [Pixels as data](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/01_pixels.md) | [Manipulating pixel data](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/02_pixels.md)
+- p5 demos (links TBA): [Image file basics]() | [Flip images]() | [Image tint]() | [Blend modes]() | [Objects with the same image]() | [Working with many images]() | [Pixel and pixel region info]() | [Objects with pixel regions]() | [Demonstrating pixel alpha]() | [Canvas pixel array]() | [Playing with canvas pixels]() | [Image pixel array]()
+- Media sources (credit the creators): [Pxhere](https://pxhere.com/) | [Unsplash](https://unsplash.com/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/Main_Page) | Your own images!
+- Supported media type and formats: [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/Media/Formats)
+- Possible inspiration:  [Joiri Minaya’s #dominicanwomangooglesearch](http://www.joiriminaya.com/dominicanwomengooglesearch) | [Photomontage by Sohei Nishino](https://www.nytimes.com/interactive/2021/10/06/magazine/sohei-nishino-waves-photographs.html) (free NYTimes subscription via [NYU](https://guides.nyu.edu/blog/NYU-Libraries-Launches-Free-Access-to-New-York-Times-and-Wall-Street-Journal) | [Four Artworks by Kensuke Koike, Photographs by Tommy Kha for The Myth of Asian American Identity](https://www.nytimes.com/2021/10/05/magazine/asian-american-identity.html) (free NYTimes subscription via [NYU](https://guides.nyu.edu/blog/NYU-Libraries-Launches-Free-Access-to-New-York-Times-and-Wall-Street-Journal)) | [The Constructed Self by Karen Navarro](https://www.karennavarroph.com/the-constructed-self) | [The Moment We Meet by 
+Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4) | [Joiners by David Hockney](https://www.google.com/search?q=David+Hockney%E2%80%99s+%E2%80%9CJoiners%E2%80%9D&client=firefox-b-1-d&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiyz_m4idPsAhVEMt8KHRFxA_kQ_AUoAXoECA4QAw&biw=1304&bih=938) | [Garbage Selfie by Jenny Odell](https://www.jennyodell.com/garbage.html) | [Pushin' Pusheen Pixels by August Luhrs](https://github.com/itpresidents/icm-help-sessions-2020/blob/master/session-06/session-06-example.md) | [2D Water Ripple Coding Challenge](https://thecodingtrain.com/CodingChallenges/102-2d-water-ripple.html) | [Dan Shiffman's Pointillism Example](https://p5js.org/examples/image-pointillism.html) | [`copy()` method Example](https://p5js.org/examples/image-copy-method.html) (similar to [`get()`](https://p5js.org/reference/#/p5.Image/get)) | [Other p5 Reference Image examples](https://p5js.org/examples/) (scroll down)
+
+**Homework assignment due Wednesday, Oct 27, at 11:59pm:**
+- TEST YOURSELF • Complete the practice questions in [Week 8 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ).
+- CREATE • The idea this week is to experiment with image files in the form of illustrations, photographic media, etc. Consider the image choice(s) carefully based on your topic(s) and goal(s). Why do you want to work with this particular imagery? In what ways can you go beyond the affordances of image editing or motion graphics software, such as Photoshop and After Effects, and use pixel data, animation, `random()`, and / or user interaction with your own programmed computation for creative expression or to tell a story? Here are a couple of ideas to get you started, but you can also create something from scratch. Feel free to incorporate p5's drawing capabilities in your sketch, as well!
+    - Create a self-portrait or portrait of someone else. How do your computational design decisions contribute to an expression of the subject's mood, personality, dreams, current situation etc.?
+    - Create a public service announcement or educational resource about an issue that is important to you or your community. What are ways to communicate an informative and engaging narrative?
+    - Create an abstract work that engages with formal visual considerations, such as line, shape, composition, color, framing, perspective, light, etc.
+    - Write a blog post that includes a link to your sketch. Document your process and include links to other projects that serve as references, inspiration, or engage with similar ideas.
+    - Submit your post in [Week 8 Exercises](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ).
+- READ • Allison Parrish's [Working with video](https://creative-coding.decontextualize.com/video/)
+- WATCH
+     - [Coding Train Video 11.1](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) on capturing your webcam ~10 min
+     - [Videos 0.1 and 7.1](https://thecodingtrain.com/learning/ml5/) from the Beginner's Guide to Machine Learning with ml5.js and an introduction and pose estimation with PoseNet ~40min
+    - (OPTIONAL We won't cover these techniques in class, but they are super fun!) [Videos 11.2, 11.4 - 11.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) on video photobooths, pixel mirrors, painting with pixels, and slit-scan video ~1hr 20min
