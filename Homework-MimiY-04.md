@@ -5,6 +5,7 @@
    - [loadImage() versus createImage()](https://editor.p5js.org/icm4.0/sketches/RLUksvNDc)
    - [Pixellated cat with get(x,y)](https://editor.p5js.org/icm4.0/sketches/OgOgo9oXQ)
    - [Pixellated mirror with createCapture()](https://editor.p5js.org/icm4.0/sketches/OGSIfgFgy)
+   - [color functions](https://editor.p5js.org/icm4.0/sketches/gIO1MKZW6)
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1tWfRWUKDXBOJMdgiu6sx7loVwmxKFsxiMV3-hvsi9DE/edit?usp=sharing).
