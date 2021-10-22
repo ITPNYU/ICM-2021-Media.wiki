@@ -2,6 +2,9 @@
 * RESOURCES FROM CLASS:
    - [Pixels Part 1](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/01_pixels.md)
    - [All the ways to create images](https://docs.google.com/document/d/13pGhsnoejJ0ul5add8TpQqGbdZdnILw3xBOM_I53yxA/edit?usp=sharing)
+   - [loadImage() versus createImage()](https://editor.p5js.org/icm4.0/sketches/RLUksvNDc)
+   - [Pixellated cat with get(x,y)](https://editor.p5js.org/icm4.0/sketches/OgOgo9oXQ)
+   - [Pixellated mirror with createCapture()](https://editor.p5js.org/icm4.0/sketches/OGSIfgFgy)
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1tWfRWUKDXBOJMdgiu6sx7loVwmxKFsxiMV3-hvsi9DE/edit?usp=sharing).
