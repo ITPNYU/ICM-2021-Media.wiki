@@ -5,8 +5,8 @@
    - [loadImage() versus createImage()](https://editor.p5js.org/icm4.0/sketches/RLUksvNDc)
    - [Fade to white](https://editor.p5js.org/icm4.0/sketches/HEd70ilHd)
    - [Converting x,y to i](https://editor.p5js.org/icm4.0/sketches/UkFZnKDee3)
-   - [Pixellated cat with get(x,y)](https://editor.p5js.org/icm4.0/sketches/OgOgo9oXQ)
-   - [Pixellated mirror with createCapture()](https://editor.p5js.org/icm4.0/sketches/OGSIfgFgy)
+   - [Pixelated cat with get(x,y)](https://editor.p5js.org/icm4.0/sketches/OgOgo9oXQ)
+   - [Pixelated mirror with createCapture()](https://editor.p5js.org/icm4.0/sketches/OGSIfgFgy)
    - [color functions](https://editor.p5js.org/icm4.0/sketches/gIO1MKZW6)
 
 * DO:
