@@ -6,7 +6,7 @@
    - [Fade to white](https://editor.p5js.org/icm4.0/sketches/HEd70ilHd)
    - [Converting x,y to i](https://editor.p5js.org/icm4.0/sketches/UkFZnKDee3)
    - [Pixelated cat with get(x,y)](https://editor.p5js.org/icm4.0/sketches/OgOgo9oXQ)
-   - [Pixelated mirror with createCapture()](https://editor.p5js.org/icm4.0/sketches/OGSIfgFgy)
+   - [Pixelated mirror with createCapture()](https://editor.p5js.org/icm4.0/sketches/OGSIfgFgy) | [Faster version](https://editor.p5js.org/icm4.0/sketches/eW8CgcFKWs)
    - [color functions](https://editor.p5js.org/icm4.0/sketches/gIO1MKZW6)
 
 * DO:
