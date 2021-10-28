@@ -22,3 +22,37 @@
    * [Introduction to Neural Networks and Pixel Analysis](https://www.youtube.com/watch?v=aircAruvnKk) (20 minutes, but be prepared to spend an hour. Don't try to watch on 2x speed.)
 
 ***
+
+# Week 9
+
+* RESOURCES FROM CLASS:
+   - [Pixels Part 2: Color](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/02_pixels.md)
+   - [Mirror](https://editor.p5js.org/icm4.0/sketches/wP4mP8Ij4)
+   - [Slit-scan](https://editor.p5js.org/icm4.0/sketches/zCLTiQ4su)
+   - [Slit-scan video](https://editor.p5js.org/icm4.0/sketches/Cx6rvfvQD)
+   - [Color Theory Examples](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+   - [Miro](https://miro.com/app/board/o9J_kg8rkZQ=/)
+
+* DO:
+   - Work in pairs. Due next week. Build a mirror to create a 1-minute self-portrait. The mirror should change over the course of the minute.
+   - Demo your experience in class:
+      - Use the p5 editor's _**present**_ link to show your project fullscreen
+      - Use createCanvas(windowWidth, windowHeight);
+      - Position and size screen elements in relation to the canvas width and height.
+      - If your image is not big enough to fill the entire screen, be mindful about the color you select for the canvas.
+      - How to do a screen record: [Mac](https://support.apple.com/guide/quicktime-player/record-your-screen-qtp97b08e666/mac) | [Windows](https://www.laptopmag.com/articles/how-to-video-screen-capture-windows-10)   
+   - Create a blog post documenting your work. Address / include the following:
+      - 5-10 words that describe the self-portrait you've created and how it changes over time.
+      - Links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+   - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/02_pixels.md)
+
+* READ AND WATCH:
+   * [Videos 17.1-17.11, Focus on 17.1, 17.3, 17.4, 17.8, 17.11](https://youtu.be/Pn1g1wjxl_0?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW) | [Code](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_sound)
+   *  Chapter 13 through Ex. 13.3 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) - [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
+   * [More sound stuff](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/03_sound.md)
+
+#### ASK
+   * Post a question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm003_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
