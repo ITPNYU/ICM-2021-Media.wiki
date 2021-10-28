@@ -123,7 +123,7 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4) | [Joiners by Dav
 **Homework assignment due Wednesday, Nov 3, at 11:59pm:**
 - TEST YOURSELF • No practice questions this week!
 - CREATE • Create a full-screen experience manipulating image(s) and / or video(s) that tells a story (interpret that as you wish). At a minimum it should have a beginning, a middle, and an end. You are welcome to use material and resources from Weeks 8-9 and beyond. 
-    - Work with a partner or group of 3. If you already have a group, mark yourself green [here](https://docs.google.com/spreadsheets/d/10diaJ2UMlz_VNrA_yooNTeciHYyYsb-Stksj_-dVPLk/edit#gid=0) by October 29 at 5:00pm ET. After that I will assign unpaired folks to random groups.
+    - Work with a partner or group of 3. [If you already have a group, mark yourself green here](https://docs.google.com/spreadsheets/d/10diaJ2UMlz_VNrA_yooNTeciHYyYsb-Stksj_-dVPLk/edit#gid=0) by October 29 at 5:00pm ET. After that I will assign unpaired folks to random groups.
     - Questions to consider:
         - How might you use color to evoke a specific feeling or a series of changing emotions as the experience progresses? 
         - If there is interaction (mouse, keyboard, movement, etc.), how might the type and manner of interaction(s) contribute to the intended experience of the piece? 
