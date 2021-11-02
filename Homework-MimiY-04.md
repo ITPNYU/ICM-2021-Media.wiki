@@ -7,7 +7,6 @@
    - [Slit-scan](https://editor.p5js.org/icm4.0/sketches/zCLTiQ4su)
    - [Slit-scan video](https://editor.p5js.org/icm4.0/sketches/Cx6rvfvQD)
    - [Color Theory Examples](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
-   - [Miro](https://miro.com/app/board/o9J_kg8rkZQ=/)
 
 * DO:
    - Work in pairs. Due next week. Build a mirror to create a 1-minute self-portrait. The mirror should change over the course of the minute.
@@ -26,9 +25,6 @@
    * [Videos 17.1-17.11, Focus on 17.1, 17.3, 17.4, 17.8, 17.11](https://youtu.be/Pn1g1wjxl_0?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW) | [Code](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_sound)
    *  Chapter 13 through Ex. 13.3 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) - [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
    * [More sound stuff](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/03_sound.md)
-
-#### ASK
-   * Post a question on [Discourse](https://discourse.itp.io/c/icm/5/) with the tag _icm003_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
