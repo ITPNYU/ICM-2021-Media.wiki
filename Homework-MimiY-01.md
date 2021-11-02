@@ -9,7 +9,7 @@
    - [Color Theory Examples](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
 
 * DO:
-   - Work in pairs. Due next week. Build a mirror to create a 1-minute self-portrait. The mirror should change over the course of the minute.
+   - Work in pairs. Due next week. Create and/or manipulate an image or video at the pixel level. The image should change over the course of the minute.
    - Demo your experience in class:
       - Use the p5 editor's _**present**_ link to show your project fullscreen
       - Use createCanvas(windowWidth, windowHeight);
