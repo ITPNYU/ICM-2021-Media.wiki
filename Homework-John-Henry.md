@@ -5,7 +5,8 @@ ICM Section 02 • Meeting Wednesday 6:40pm - 9:10pm ET in Room 410
 - [Contacting John Henry](https://github.com/ITPNYU/ICM-2021-Media/blob/master/sections/02_JohnHenry.md)
 - [About Our Course](https://github.com/ITPNYU/ICM-2021-Media#icm-2021-media)
 - [Week 8 Images](#week-8-images)
-<!-- - [Week 9](#-week-9)
+- [Week 9 Video](#week-9-video)
+<!--
 - [Week 10](#-week-10)
 - [Week 11](#-week-11)
 - [Week 12](#-week-12)
@@ -116,8 +117,6 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 ---
 
-#
-
 ## Week 8 Images
 
 **Resources:**
@@ -154,6 +153,47 @@ A big part of learning at ITP is learning from each other. Share your work and i
 **Resources:**
 
 - [Week 9 syllabus resources](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/02_pixels.md)
+
+---
+
+#
+
+## Week 9 Video
+
+**Resources:**
+
+- [Week 8 syllabus resources](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/01_pixels.md)
+- [Week 9 syllabus resources](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/02_pixels.md)
+
+- [Sketches from class](https://editor.p5js.org/jht1493/sketches)
+- [Sketches from video tutorial](https://editor.p5js.org/jht1493/collections/XKr_AXpaT)
+
+### [Week 9 Slides](https://docs.google.com/presentation/d/1mUMBhXYIFc4-Wj03Ouin0EQQuUsc0JtxAFU7ZbZeotE/edit#slide=id.p)
+
+**Homework assignment due Tuesday, Nov 9, at 11:59pm:**
+
+### Exercises
+
+- Complete the Practice questions [in this Week 9 Exercises document](https://docs.google.com/document/d/1ha2NP8e7Jw71Wt2o9Nm-kAJ3MrAUNPS4B_JDHPrV5LU/edit)
+
+- Submit links to post and sketches [in this form](https://forms.gle/rWdzzzH67NoGWAmm8).
+
+### (after exercises) Watch video tutorials
+
+- WATCH Coding Train Videos 17.1 - 17.5, 17.8 - 7.11 ~1hr 45min
+  - [17.1: Loading and Playing](https://www.youtube.com/watch?v=Pn1g1wjxl_0&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW&index=1)
+  - [17.2 Play and Pause Button](https://www.youtube.com/watch?v=YcezEwOXun4&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW&index=2)
+  - [17.3 Timing, Jumps and Cues](https://www.youtube.com/watch?v=SfA5CghXw18&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW&index=3)
+  - [17.4 Amplitude Analysis](https://www.youtube.com/watch?v=NCCHQwNAN6Y&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW&index=4)
+  - [17.5 Adding Sound Effects](https://www.youtube.com/watch?v=40Me1-yAtTc&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW&index=5)
+  - [17.8 Microphone Input](https://www.youtube.com/watch?v=q2IDNkUws-A&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW&index=8)
+  - [17.9 Sound Visualization: Graphing Amplitude](https://www.youtube.com/watch?v=jEwAMgcCgOA&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW&index=9)
+  - [17.10 Sound Visualization: Radial Graph](https://www.youtube.com/watch?v=h_aTgOl9J5I&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW&index=10)
+  - [17.11 Sound Visualization: Frequency Analysis with FFT](https://www.youtube.com/watch?v=2O3nm0Nvbi4&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW&index=11)
+
+Code for these examples are in the repo for the [CodingTrain website](https://github.com/CodingTrain/website/tree/main/Tutorials/P5JS/p5.js_sound).
+
+I've also extraced the code [into this smaller web site](https://github.com/jht9629/p5.js_examples).
 
 #
 
