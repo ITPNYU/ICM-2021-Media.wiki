@@ -34,6 +34,7 @@
    * Yiting (and Addison) -- [Blog post](https://yz7720.wixsite.com/website/post/andy-warhol-would-love-this), [Andy Warhol would love this?](https://editor.p5js.org/yz7720/sketches/RjnvQqKKZ)
    * Erin & Lynn -- [Week 9 Blog(Erin)](https://erintao.com/Week9), [Giant MeshCloth Mirror](https://editor.p5js.org/Erintao/sketches/lqFO8fCOw)
    * Chengbo -- [Week 9 Blog](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/wiki/Week-9-Blog), [Week 9 Project](https://preview.p5js.org/chengboxing/present/yWAihSjhJ)
+   * Sharan & Sammy -- [Blog Post (scroll down)](https://sharanmohanadoss.wordpress.com/blog/), [Week 8 Project - [The Mustache Monkey](https://editor.p5js.org/sharandoss/full/xtWEykDOW)] [Week 9 Project - [Talking Heads](https://editor.p5js.org/sharandoss/full/duTtfIjis)] (For Presentation, please select Sammy's links, some glitch on week 9 project)
 
 ***
 
