@@ -36,7 +36,7 @@
    * Chengbo -- [Week 9 Blog](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/wiki/Week-9-Blog), [Week 9 Project](https://preview.p5js.org/chengboxing/present/yWAihSjhJ)
    * Sharan & Sammy -- [Blog Post (scroll down)](https://sharanmohanadoss.wordpress.com/blog/),[[The Mustache Monkey ](https://editor.p5js.org/sharandoss/sketches/xtWEykDOW) ][Week 9 Project - [Talking Heads](https://editor.p5js.org/sharandoss/full/duTtfIjis)] [Sammy Blog Post](https://sammy-ray-blog1.tumblr.com/post/666936100451942400/icm-week-8-and-9), [Week 8 Code, Monkey](https://editor.p5js.org/swankynels/sketches/Ulxq1P_-P) [Week 9 Code, Cartoon Talking](https://editor.p5js.org/swankynels/sketches/-n_TeODe3) (For Presentation, Select Sharan's week 8 and Sammy's Week 9. Different Iterations and such :))
    * Persia & Gabe -- [11-03-2021 ICM](https://peixian-wu.com/11-03-2021-ICM),[color project by Gabe,Persia](https://preview.p5js.org/1375625397/present/s0ybqIv7g)
-   * Doris & Rockey --[klotski mirror](https://editor.p5js.org/rockeyhere/sketches/-bewTMKAb)
+   * Doris & Rockey -- [Week 9 blog](https://yunqidong819.cargo.site/10-28-ICM)[klotski mirror](https://editor.p5js.org/rockeyhere/sketches/-bewTMKAb)
    * Sophia & Chengbo -- [Week 9 Blog](https://virtualsophia.cargo.site/ICM-Week-7),[Week 9 Project](https://preview.p5js.org/sophiambaker/present/r0C433qBO)
    * Cynthia & Henry --[Week 9 Blog](https://cynthiaye.notion.site/Mirror-Project-6545cc9e832347e7bd13705869b08369), [Digitized Self](https://preview.p5js.org/XinlanYe/present/Do3Cq5f8Z)
    * Tuan & Xuan --[Week 9 Project](https://editor.p5js.org/tuantinghuang/present/EA-vIC7yQ), [Mirror Blog Post](https://wp.nyu.edu/tuan/icm-mirror/)
