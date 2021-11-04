@@ -33,6 +33,8 @@
    * Lifei (and Sarah) -- [Week 9 Blog post ](https://lifeiwang.com/introduction-to-computational-media/blog-post-week9), [Phyllotaxis w contrast](https://editor.p5js.org/lifeiwww/full/3QrKnDgus)
    * Yiting (and Addison) -- [Blog post](https://yz7720.wixsite.com/website/post/andy-warhol-would-love-this), [Andy Warhol would love this?](https://editor.p5js.org/yz7720/sketches/RjnvQqKKZ)
    * Erin & Lynn -- [Week 9 Blog(Erin)](https://erintao.com/Week9), [Giant MeshCloth Mirror](https://editor.p5js.org/Erintao/sketches/lqFO8fCOw)
+   * Chengbo -- [Week 9 Blog](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/wiki/Week-9-Blog), [Week 9 Project](https://editor.p5js.org/chengboxing/sketches/yWAihSjhJ)
+
 ***
 
 # Week 8
