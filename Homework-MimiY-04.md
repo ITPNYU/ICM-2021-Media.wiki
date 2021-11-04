@@ -66,7 +66,6 @@
 ## Week 10
 * RESOURCES FROM CLASS:
    - [Sound Part 1](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/03_sound.md)
-   - [Miro](https://miro.com/app/board/o9J_lf4V2pQ=/)
    - [Scale Ratios](https://docs.google.com/spreadsheets/d/1vvCbnM04wK5RnJKnqWeEB-JNA9OJJilBbvRWvrpW_pg/edit?usp=sharing)
    - [p5.SoundFile](https://editor.p5js.org/icm4.0/sketches/8WJe40eTh)
    - [Mic p5.FFT()](https://editor.p5js.org/icm4.0/sketches/Xs5E9gPoG)
