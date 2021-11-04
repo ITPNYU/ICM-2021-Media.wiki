@@ -38,7 +38,7 @@
    * Persia & Gabe -- [11-03-2021 ICM](https://peixian-wu.com/11-03-2021-ICM),[color project by Gabe,Persia](https://preview.p5js.org/1375625397/present/s0ybqIv7g)
    * Doris & Rockey --[klotski mirror](https://editor.p5js.org/rockeyhere/sketches/-bewTMKAb)
    * Sophia & Chengbo -- [Week 9 Blog](https://virtualsophia.cargo.site/ICM-Week-7),[Week 9 Project](https://preview.p5js.org/sophiambaker/present/r0C433qBO)
-   * Cynthia & Henry --[Week 9 Blog](https://cynthiaye.notion.site/Mirror-Project-6545cc9e832347e7bd13705869b08369),[Digitized Self]（https://preview.p5js.org/heshuhao218/present/x56EF_HRQ）
+   * Cynthia & Henry --[Week 9 Blog](https://cynthiaye.notion.site/Mirror-Project-6545cc9e832347e7bd13705869b08369), [Digitized Self](https://preview.p5js.org/heshuhao218/present/x56EF_HRQ)
 
 ***
 
