@@ -39,7 +39,7 @@
    * Doris & Rockey --[klotski mirror](https://editor.p5js.org/rockeyhere/sketches/-bewTMKAb)
    * Sophia & Chengbo -- [Week 9 Blog](https://virtualsophia.cargo.site/ICM-Week-7),[Week 9 Project](https://preview.p5js.org/sophiambaker/present/r0C433qBO)
    * Cynthia & Henry --[Week 9 Blog](https://cynthiaye.notion.site/Mirror-Project-6545cc9e832347e7bd13705869b08369), [Digitized Self](https://preview.p5js.org/XinlanYe/present/Do3Cq5f8Z)
-   * Tuan & Xuan --[Week 9 Project](https://editor.p5js.org/tuantinghuang/sketches/EA-vIC7yQ)
+   * Tuan & Xuan --[Week 9 Project](https://editor.p5js.org/tuantinghuang/present/EA-vIC7yQ), [Mirror Blog Post](https://wp.nyu.edu/tuan/icm-mirror/)
 
 ***
 
