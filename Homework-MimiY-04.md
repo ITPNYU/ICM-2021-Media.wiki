@@ -29,7 +29,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Sarah -- [Week 9 Blog post ](https://wp.nyu.edu/tischschoolofthearts-sarahelix/week-9-icm-pixel-play/), [Phyllotaxis w contrast (working title) ](https://editor.p5js.org/lifeiwww/sketches/3QrKnDgus)
-
+   * Addison -- [The "Warholizer"](https://itpandmeaddisonworthington.wordpress.com/2021/11/03/icm-week-9-the-warholizer/), [Warholizer (May not work on your screen)](https://editor.p5js.org/AddisonWorthington/sketches/8K13ocUYP)
 ***
 
 # Week 8
