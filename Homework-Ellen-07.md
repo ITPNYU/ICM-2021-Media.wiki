@@ -3,7 +3,7 @@ ICM Section 07 • Meeting Mondays 12:20PM - 2:50PM ET in Room 410
 - [Contact Ellen](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-07#contact-ellen)
 - [About Our Course](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-07#about-our-course)
 - [Week 8 • Nov 1 • Images](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-07#week-8--nov-1--images)
-- Week 9 • Nov 8 • Video
+- [Week 9 • Nov 8 • Video]()
 - Week 10 • Nov 15 • Sound Analysis and Visualization
 - Week 11 • Nov 22 • Sound Synthesis
 - Week 12 • Nov 29 • Text / Data / Final Project Proposals
@@ -102,3 +102,36 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4) | [Joiners by Dav
      - [Coding Train Video 11.1](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) on capturing your webcam ~10 min
      - [Videos 0.1 and 7.1](https://thecodingtrain.com/learning/ml5/) from the Beginner's Guide to Machine Learning with ml5.js and an introduction and pose estimation with PoseNet ~40min
     - (OPTIONAL We won't cover these techniques in class, but they are super fun!) [Videos 11.2, 11.4 - 11.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) on video photobooths, pixel mirrors, painting with pixels, and slit-scan video ~1hr 20min
+
+## Week 9 • Nov 8 • Video
+**In class:**
+- Share our homework
+- Video file basics
+- Webcam basics
+- Brief introduction to machine learning
+- Body point estimation with [PoseNet](https://learn.ml5js.org/#/reference/posenet), [Handpose](https://learn.ml5js.org/#/reference/handpose), and [Facemesh](https://learn.ml5js.org/#/reference/facemesh)
+- Related projects
+
+**Examples:**
+- Syllabus resources [Pixels as data](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/01_pixels.md) | [Manipulating pixel data](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/02_pixels.md)
+- p5 demos (links TBA): [Video file basics]() | [Video pixel regions](https://editor.p5js.org/enickles/sketches/va5ljjMst) | [Webcam basics]() | [Webcam rotate](https://editor.p5js.org/enickles/sketches/ivpGoA6rP) | [Webcam pixel regions](https://editor.p5js.org/enickles/sketches/b_YNs2mHC) | [Webcam rainbow grid](https://editor.p5js.org/enickles/sketches/-ybPq323U) | [Webcam pixel array]() | [PoseNet basics]() | [PoseNet Drawing with keypoint]() | [PoseNet Keypoint with slider]()
+- Media sources (credit the creators): [Videvo](https://www.videvo.net) | [Videezy](https://www.videezy.com/) | Your own video!
+- Supported media type and formats: [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/Media/Formats)
+- Option to downsize video files: [VLC](https://www.videolan.org/vlc/index.html) (free) > File > Convert / Stream > Customize > Video codec
+- Possible inspiration: [A Slice of Shared Self by Yuguang Zhang](https://itp.nyu.edu/adjacent/issue-8/2021/09/13/yg/) | [Coding Traing Videos on video photobooths, pixel mirrors, painting with pixels, and slit-scan video](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) | [Flickering Existence by Liu Chang](http://www.liuchang.work/#/flickering-existence/) | [Danny Rozin](http://www.smoothware.com/danny/) | [Más Que la Cara by Zach Lieberman](https://zachlieberman.medium.com/m%C3%A1s-que-la-cara-overview-48331a0202c0) | [Aspire Mirror by Joy Buolamwini](https://medium.com/mit-media-lab/incoding-in-the-beginning-4e2a5c51a45d) | [Maya Man PoseNet Sketchbook](https://googlecreativelab.github.io/posenet-sketchbook/) | [Body, Movement, Language: AI Sketches With Bill T. Jones](https://experiments.withgoogle.com/billtjonesai) | [Pose estimatiom examples listed on TensorFlow.org](https://www.tensorflow.org/lite/examples/pose_estimation/overview#further_reading_and_resources)  (scroll down)  | [Charlie Gerard Qua*run*tine](https://charliegerard.dev/project/quaruntine) and [Beat pose](https://charliegerard.dev/project/beat-pose/) | [Vibert Thio ITP Web Olympic](https://vibertthio.com/web-olympic/) | [Richard Yee Touch Type: Interactive Typography](https://experiments.withgoogle.com/touch-type) | [Casher Drawing with Body](http://cmuems.com/2018/60212f/casher/10/12/casher-body/) 
+
+**Homework assignment due Sunday, Nov 14, at 11:59pm:**
+- TEST YOURSELF • No practice questions this week!
+- CREATE • Create a full-screen experience manipulating image(s) and / or video(s) that tells a story (interpret that as you wish). At a minimum it should have a beginning, a middle, and an end. You are welcome to use material and resources from Weeks 8-9 and beyond. 
+    - Work with a partner or group of 3. [If you already have a group, mark yourself green here](https://docs.google.com/spreadsheets/d/1cRehOutK-8xrDu-JK2z925v9gOanD5K79qXO4h3h3PY/edit#gid=0) by Tuesday, Nov 9, at 5:00pm ET. After that I will assign unpaired folks to random groups.
+    - Questions to consider:
+        - How might you use color to evoke a specific feeling or a series of changing emotions as the experience progresses? 
+        - If there is interaction (mouse, keyboard, movement, etc.), how might the type and manner of interaction(s) contribute to the intended experience of the piece? 
+    - Technical notes for fullscreen: 
+        - createCanvas(windowWidth, windowHeight);
+        - Position and size screen elements in relation to the canvas width and height.
+        - If the experience does not fill the entire screen (e.g. pixel by pixel manipulation can be computationally expensive in the browser), be mindful about the color you select for the canvas.
+        - These p5 functions might be useful, too: [windowResized](https://p5js.org/reference/#/p5/windowResized) and [fullscreen](https://p5js.org/reference/#/p5/fullscreen).
+    - Everyone should write their own blog post describing their work and code contribution with a link to a sketch. Be sure to include links to other projects that serve as references, inspiration, or engage with similar ideas.
+    - Submit your post in [Week 9 Exercise](https://drive.google.com/drive/u/1/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF).
+- WATCH • [Coding Train Videos 17.1 - 17.5, 17.8 -  7.11](https://www.youtube.com/watch?v=Pn1g1wjxl_0&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW) on sound file basics and visualizations ([code](https://github.com/CodingTrain/website/tree/main/Tutorials/P5JS/p5.js_sound)) ~1hr 45min
