@@ -28,6 +28,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+   * Josephine & Olivia -- [Blog Post](https://pw2257.wixsite.com/website/post/icm-assignment-week-9-pixels), [Vintage Polaroid](https://preview.p5js.org/josephinewang/present/lI3Lf43tD)
 
 ***
 
