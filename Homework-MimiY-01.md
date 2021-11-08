@@ -29,7 +29,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Josephine & Olivia -- [Blog Post (Josephine)](https://pw2257.wixsite.com/website/post/icm-assignment-week-9-pixels), [Blog Post (Olivia)](https://wp.nyu.edu/oliviayinjx/icm-02-mirror/), [Vintage Polaroid](https://preview.p5js.org/josephinewang/present/lI3Lf43tD)
-   * vesper & Shuchen -- [Blog Post](http://vesper-guo.com/2021/11/02/icm-week9/), [color not color](https://preview.p5js.org/vesperguo/embed/-qm0M-Ei8b)
+   * vesper & Shuchen -- [Blog Post](http://vesper-guo.com/2021/11/02/icm-week9/), [color not color](https://preview.p5js.org/vesperguo/present/-qm0M-Ei8b)
 
 ***
 
