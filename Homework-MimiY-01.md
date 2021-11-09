@@ -31,7 +31,7 @@
    * Josephine & Olivia -- [Blog Post (Josephine)](https://pw2257.wixsite.com/website/post/icm-assignment-week-9-pixels), [Blog Post (Olivia)](https://wp.nyu.edu/oliviayinjx/icm-02-mirror/), [Vintage Polaroid](https://preview.p5js.org/josephinewang/present/lI3Lf43tD)
    * vesper & Shuchen -- [Blog Post](http://vesper-guo.com/2021/11/02/icm-week9/), [Blog (Shuchen)](https://confused-bronze-9f9.notion.site/Week8-9-Project-Stroop-Mirror-a2cd40e487474191b95a35f33a642e62) [color not color](https://preview.p5js.org/vesperguo/present/-qm0M-Ei8b)
    * Ophelia (Ming) -- [Blog Post](https://www.opheliaming.com/icm/icm-p1), [HANG IN THERE](https://preview.p5js.org/opheliaming/present/KUUIQvC2N)
-   * Nunu & Nana -- [Sketch](https://editor.p5js.org/nunuyangxu/full/_e6nqFDT7)
+   * Nunu & Nana -- [Sketch](https://editor.p5js.org/nunuyangxu/full/_e6nqFDT7)，[Blog Post](https://www.nunuxu.com/post/week09_hm)
    * Honglin & Angel -- [Sketch1](https://preview.p5js.org/angelmai301/present/R80u9eUh8) [Sketch2](https://preview.p5js.org/HonglinCai/present/Etzpcm-Ab) [Sketchfinal](https://preview.p5js.org/angelmai301/present/4REuesfRx)
 [Blog](https://honglincaiicm.blogspot.com/2021/11/week-9.html) [Angel Blog](https://angel-mai.com/2021/11/08/icm-week-9/)
    * Coco Ma & Ruoxiao Sun -- [Red Light Green Light](https://editor.p5js.org/MidnightCo1/sketches/roMOtPsQD),
