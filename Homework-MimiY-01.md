@@ -33,7 +33,7 @@
    * Ophelia (Ming) -- [Blog Post](https://www.opheliaming.com/icm/icm-p1), [HANG IN THERE](https://preview.p5js.org/opheliaming/present/KUUIQvC2N)
    * Nunu & Nana -- [Sketch](https://editor.p5js.org/nunuyangxu/full/_e6nqFDT7)
    * Honglin & Angel -- [Sketch1](https://preview.p5js.org/angelmai301/present/R80u9eUh8) [Sketch2](https://preview.p5js.org/HonglinCai/present/Etzpcm-Ab) [Sketchfinal](https://preview.p5js.org/angelmai301/present/4REuesfRx)
-[Blog](https://honglincaiicm.blogspot.com/2021/11/week-9.html)
+[Blog](https://honglincaiicm.blogspot.com/2021/11/week-9.html) [Angel Blog](https://angel-mai.com/2021/11/08/icm-week-9/)
    * Coco Ma & Ruoxiao Sun -- [Red Light Green Light](https://editor.p5js.org/MidnightCo1/sketches/roMOtPsQD),
 
 ***
