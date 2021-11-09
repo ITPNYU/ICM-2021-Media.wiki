@@ -36,7 +36,7 @@
 [Blog](https://honglincaiicm.blogspot.com/2021/11/week-9.html) [Angel Blog](https://angel-mai.com/2021/11/08/icm-week-9/)
    * Coco Ma & Ruoxiao Sun -- [Red Light Green Light](https://editor.p5js.org/MidnightCo1/sketches/roMOtPsQD), [Week8 & Week9 Blog (Ruoxiao)](https://www.notion.so/Week-8-Week9-Red-Light-Green-Light-30d08aa192f2437187ae1cf0c913516d),
    * Cat & Shanshan --[rrrrrggggggbbbbbb](https://preview.p5js.org/baiss33/present/Oiv-qKuAB)
-   * Tony & Lauren -- [minions](https://editor.p5js.org/tonyli/sketches/Q2kr2bFFy)
+   * Tony & Lauren -- [minions](https://editor.p5js.org/tonyli/sketches/Q2kr2bFFy) [mirror](https://editor.p5js.org/tonyli/sketches/xo66pwDXB)
 
 ***
 
