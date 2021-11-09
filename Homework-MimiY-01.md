@@ -34,8 +34,7 @@
    * Nunu & Nana -- [Sketch](https://editor.p5js.org/nunuyangxu/full/_e6nqFDT7)，[Blog Post](https://www.nunuxu.com/post/week09_hm)
    * Honglin & Angel -- [Sketch1](https://preview.p5js.org/angelmai301/present/R80u9eUh8) [Sketch2](https://preview.p5js.org/HonglinCai/present/Etzpcm-Ab) [Sketchfinal](https://preview.p5js.org/angelmai301/present/4REuesfRx)
 [Blog](https://honglincaiicm.blogspot.com/2021/11/week-9.html) [Angel Blog](https://angel-mai.com/2021/11/08/icm-week-9/)
-   * Coco Ma & Ruoxiao Sun -- [Red Light Green Light](https://editor.p5js.org/MidnightCo1/sketches/roMOtPsQD),
-   * Shanshan & Cat -- [RGB timewrap](https://editor.p5js.org/baiss33/sketches/Oiv-qKuAB)
+   * Coco Ma & Ruoxiao Sun -- [Red Light Green Light](https://editor.p5js.org/MidnightCo1/sketches/roMOtPsQD),[Week8 & Week9 Blog (Ruoxiao)](),
 
 ***
 
