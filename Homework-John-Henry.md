@@ -6,8 +6,8 @@ ICM Section 02 • Meeting Wednesday 6:40pm - 9:10pm ET in Room 410
 - [About Our Course](https://github.com/ITPNYU/ICM-2021-Media#icm-2021-media)
 - [Week 8 Images](#week-8-images)
 - [Week 9 Video](#week-9-video)
+- [Week 10](#week-10-sound-analysis)
 <!--
-- [Week 10](#-week-10)
 - [Week 11](#-week-11)
 - [Week 12](#-week-12)
 - [Week 13](#-week-13)
@@ -156,8 +156,6 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 ---
 
-#
-
 ## Week 9 Video
 
 **Resources:**
@@ -194,6 +192,42 @@ A big part of learning at ITP is learning from each other. Share your work and i
 Code for these examples are in the repo for the [CodingTrain website](https://github.com/CodingTrain/website/tree/main/Tutorials/P5JS/p5.js_sound).
 
 I've also extraced the code [into this smaller web site](https://github.com/jht9629/p5.js_examples).
+
+---
+
+#
+
+## Week 10 Sound Analysis
+
+**Resources:**
+
+- [Week 10 syllabus resources](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/03_sound.md)
+
+- [Sketches from class](https://editor.p5js.org/jht1493/sketches)
+- [Sketches from video tutorial](https://editor.p5js.org/jht1493/collections/xgLMHI3T8)
+
+### [Week 10 Slides](https://docs.google.com/presentation/d/1yuAv1gZV0ai5ih5ZUk2qUQYpvtxTbp4PCCIYf4CTdJ4/edit#slide=id.p)
+
+**Homework assignment due Tuesday, Nov 9, at 11:59pm:**
+
+### Exercises
+
+- Complete the Exercise [in this Week 10 Exercise document](https://docs.google.com/document/d/1HbmTXhx6qfBx0gNwE0LYMUwd7qe-AAAs2e9Ltaj2NQM/edit)
+
+- Submit links to post and sketches [in this form](https://forms.gle/rWdzzzH67NoGWAmm8).
+
+### (after exercises) INTERACT / READ / LISTEN / Watch video tutorials
+
+- INTERACT / READ / LISTEN
+
+  - [Beats](https://learningmusic.ableton.com/make-beats/make-beats.html) and [Notes and Scales](https://learningmusic.ableton.com/notes-and-scales/notes-and-scales.html)
+  - [Synthesizing and analyzing sound](https://creative-coding.decontextualize.com/synthesizing-analyzing-sound/) by Allison Parrish
+  - [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) ~4 min
+  - [How Generative Music Works by Tero Parviainen](https://teropa.info/loop/#/title) (so many examples!) ~10 min
+
+- WATCH Coding Train Videos 17.6 and 17.7 ~26 min
+  - [17.6: Sound Synthesis](https://www.youtube.com/watch?v=Bk8rLzzSink&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW&index=6)
+  - [17.7: ADSR Envelope](https://www.youtube.com/watch?v=wUSva_BnedA&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW&index=7)
 
 #
 
