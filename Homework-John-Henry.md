@@ -208,7 +208,7 @@ I've also extraced the code [into this smaller web site](https://github.com/jht9
 
 ### [Week 10 Slides](https://docs.google.com/presentation/d/1yuAv1gZV0ai5ih5ZUk2qUQYpvtxTbp4PCCIYf4CTdJ4/edit#slide=id.p)
 
-**Homework assignment due Tuesday, Nov 9, at 11:59pm:**
+**Homework assignment due Tuesday, Nov 16, at 11:59pm:**
 
 ### Exercises
 
