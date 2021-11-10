@@ -6,7 +6,7 @@ ICM Section 02 • Meeting Wednesday 6:40pm - 9:10pm ET in Room 410
 - [About Our Course](https://github.com/ITPNYU/ICM-2021-Media#icm-2021-media)
 - [Week 8 Images](#week-8-images)
 - [Week 9 Video](#week-9-video)
-- [Week 10](#week-10-sound-analysis)
+- [Week 10 Sound Analysis](#week-10-sound-analysis)
 <!--
 - [Week 11](#-week-11)
 - [Week 12](#-week-12)
