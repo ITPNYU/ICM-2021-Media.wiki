@@ -184,12 +184,12 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4) | [Joiners by Dav
 
 **Examples:**
 - [Week 11 syllabus resources](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/04_sound.md)
-- p5 demos, Making notes (links TBA): 
-  - `yourSoundFile.rate()`, note ratios [Pitch Slider](https://editor.p5js.org/enickles/sketches/kV3sPUMaX) | [Note Ratios Columns]()
-  - p5.Oscillator, note frequencies [Sine Wave Oscillator]() | [Different Wave Types](https://editor.p5js.org/enickles/sketches/PDdR3nCMo) | [Note Frequencies Columns]()
+- p5 demos, Making notes: 
+  - `yourSoundFile.rate()`, note ratios [Pitch Slider](https://editor.p5js.org/enickles/sketches/kV3sPUMaX) | [Note Ratios Columns](https://editor.p5js.org/enickles/sketches/CD6EdHq3X)
+  - p5.Oscillator, note frequencies [Sine Wave Oscillator](https://editor.p5js.org/enickles/sketches/UTtSFolwq) | [Different Wave Types](https://editor.p5js.org/enickles/sketches/PDdR3nCMo) | [Note Frequencies Columns](https://editor.p5js.org/enickles/sketches/6jh-N5RXY)
   - p5.Oscillator, note ratios [Melody using Random](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB) | [Diatonic Melody](https://editor.p5js.org/icm4.0/sketches/mpq_6qLVe) | [Random Diatonic Chords](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM) 
-- p5 demos, Sound effects (links TBA): 
-  - p5.Envelope (ADSR) [With Oscillator]() | [With Sample](https://editor.p5js.org/enickles/sketches/naDH3d9hS) 
+- p5 demos, Sound effects: 
+  - p5.Envelope (ADSR) [With Oscillator](https://editor.p5js.org/enickles/sketches/Y7f8nKr_l) | [With Sample](https://editor.p5js.org/enickles/sketches/naDH3d9hS) 
   - p5 effects [p5.Delay](https://editor.p5js.org/enickles/sketches/9ZPgG_lr5) | [p5.Reverb](https://editor.p5js.org/enickles/sketches/O3BmSl6Zm) | [p5.Distortion](https://editor.p5js.org/enickles/sketches/KHcDAExYk) | [p5.Filter](https://editor.p5js.org/enickles/sketches/5uGLo3DSS)
 - p5 demos, Timing and patterns:
   - frameCount and Modulo [MIDI Sequencer](https://editor.p5js.org/enickles/sketches/Z3tuXo9uB) | [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy) | [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V) | [Shifting Syncopation Drum](https://editor.p5js.org/icm4.0/sketches/elIT5rHVV)
