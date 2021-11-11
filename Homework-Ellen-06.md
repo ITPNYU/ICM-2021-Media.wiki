@@ -174,7 +174,6 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4) | [Joiners by Dav
 
 ## Week 11 • Nov 11 • Sound Synthesis
 **In class:**
-- Quick survey for next week
 - Share our homework
 - Making notes
 - Sound effects
