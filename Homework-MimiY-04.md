@@ -2,7 +2,7 @@
 * RESOURCES FROM CLASS:
    - [Sound Part 2](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/04_sound.md)
    - Code Examples:
-      - [Melody Maker](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB) | [noise()](https://p5js.org/reference/#/p5/noise) | [noise() tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w)
+      - [Melody Maker](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB)| [noise()](https://p5js.org/reference/#/p5/noise) | [noise() tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w)
       - [Harmony Maker](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
       - [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
       - [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V)
