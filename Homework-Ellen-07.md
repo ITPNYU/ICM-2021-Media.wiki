@@ -4,7 +4,7 @@ ICM Section 07 • Meeting Mondays 12:20PM - 2:50PM ET in Room 410
 - [About Our Course](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-07#about-our-course)
 - [Week 8 • Nov 1 • Images](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-07#week-8--nov-1--images)
 - [Week 9 • Nov 8 • Video](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-07#week-9--nov-8--video)
-- [Week 10 • Nov 15 • Sound Analysis and Visualization]()
+- [Week 10 • Nov 15 • Sound Analysis and Visualization](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-07#week-10--nov-15--sound-analysis-and-visualization)
 - Week 11 • Nov 22 • Sound Synthesis
 - Week 12 • Nov 29 • Text / Data / Final Project Proposals
 - Week 13 • Dec 6 • Final Project User Testing
