@@ -32,7 +32,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code), [Recording](Embed Link to Recording)
    * Persia & Xuan -- [WEEK 11 PROJECT](https://editor.p5js.org/jh7679/sketches/5IxwaDIT6)
-   * Cynthia & Sammy -- [OUR CODE](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy),[Sammy Blog, just the technical aspects here](https://sammy-ray-blog1.tumblr.com/post/667948401593384961/week-11-icm-sound-project-wcynthia)
+   * Cynthia & Sammy -- [OUR CODE](https://editor.p5js.org/swankynels/sketches/MGHnd8e3C), [Sammy Blog, just the technical aspects here](https://sammy-ray-blog1.tumblr.com/post/667948401593384961/week-11-icm-sound-project-wcynthia)
 ***
 
 ## Week 10
