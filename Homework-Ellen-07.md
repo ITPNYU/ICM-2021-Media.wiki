@@ -150,10 +150,10 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4) | [Joiners by Dav
 - [But what is the Fourier Transform? A visual introduction](https://www.youtube.com/watch?v=spUNpyF58BY) by 3Blue1Brown
 - Supported media type and formats: [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Containers) 
 - p5 demos (links TBA):
-  - p5.SoundFile [Basics]() | [Multiple Sound Files]()
-  - p5.AudioIn Mic [Mic]()
-  - p5.Amplitude [Sound Files + Mic]()
-  - p5.FFT [Waveform]() | [Analyze]() 
+  - p5.SoundFile [Basics](https://editor.p5js.org/enickles/sketches/jMBLDvqDe) | [Multiple Sound Files](https://editor.p5js.org/enickles/sketches/G9U9Q31ZT)
+  - p5.AudioIn Mic [Mic](https://editor.p5js.org/enickles/sketches/TxKfkmnEI)
+  - p5.Amplitude [Sound Files + Mic](https://editor.p5js.org/enickles/sketches/OH4HePoL0)
+  - p5.FFT [Waveform](https://editor.p5js.org/enickles/sketches/FQoj-VOt8) | [Analyze](https://editor.p5js.org/enickles/sketches/kI2Md3b8e) 
 - Media sources (credit the creators): [Orchestral Sample Library](http://virtualplaying.com/virtual-playing-orchestra/) | [Another  Orchestral Sample Library](https://github.com/sgossner/VSCO-2-CE) | [Free Music Archive](https://freemusicarchive.org/) | [Freesound](https://freesound.org/) | [BBC Sound Effects](http://bbcsfx.acropolis.org.uk/) | [Sound of Picture](https://www.soundofpicture.com/) | Routing computer sound with [Blackhole](https://github.com/ExistentialAudio/BlackHole) | Record or generate your own!
 - Tools: [Audacity](https://www.audacityteam.org/) for audio editing | [media.io](https://www.media.io/) for converting media files
 - Possible inspiration: [Visualizing Music with p5.js](https://therewasaguy.github.io/p5-music-viz/) |  [Patatap](https://patatap.com/) | [Typatone](https://typatone.com/) | [Singing Swan Tutorial](https://bytesizecoding.com/f/singing-swan-tutorial-using-p5js-bezier-curve-and-sound?blogcategory=p5.js) | [Chrome Music Lab](https://musiclab.chromeexperiments.com/Experiments) | [Bloom: 10 Worlds app](https://www.youtube.com/watch?v=rGAUQmfV6w4) 
