@@ -4,7 +4,7 @@
 - Class Outlines and Assignments
   - [Week 8. Pixels I](#Week-8-Pixels-I)
   - [Week 9. Pixels II](#Week-9-Pixels-II)
-  - Week 10. Sound I
+  - [Week 10. Sound I](#Week-10-Sound-I)
   - Week 11. Sound II
   - Week 12. Text
   - Week 13. Data
@@ -45,7 +45,7 @@ If you find yourself struggling, there are many forms of support at ITP:
 I will post all in-class examples, references and notes on this [shared document](https://docs.google.com/document/d/14j92cbKJuhFyXiNEZx6krtNJAlkc_vdnqU_n31f2zsc/edit#). 
 
 ## Week 8. Pixels I. 
-* RESOURCES FOR CLASS:
+* RESOURCES:
    - [Pixels Part 1](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/01_pixels.md)  
 
 * DO:
@@ -63,7 +63,7 @@ I will post all in-class examples, references and notes on this [shared document
 
 # Week 9. Pixels II
 
-* RESOURCES FOR CLASS:
+* RESOURCES:
    - [Pixels Part 2: Color](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/02_pixels.md)
 
 * DO:
@@ -83,4 +83,24 @@ I will post all in-class examples, references and notes on this [shared document
    * [Videos 17.1-17.11, Focus on 17.1, 17.3, 17.4, 17.8, 17.11](https://youtu.be/Pn1g1wjxl_0?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW) | [Code](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_sound)
    *  Chapter 13 through Ex. 13.3 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) - [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
    * [More sound stuff](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/03_sound.md)
+
+## Week 10. Sound I 
+* RESOURCES:
+   - [Sound Part 1](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/03_sound.md)
+
+* DO:
+   - [Complete this worksheet](https://docs.google.com/document/d/1xJ4q98Sx0ybr0ZCpgsPBD_v9vVDIPxt7qwtWdjytmvU/edit?usp=sharing).
+   - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1XEZv6H7B0r8Pt-SH2zqWRkQ9lSbvJLDe?usp=sharing).
+   - Work in pairs. Due in 2 weeks. Create a 30-60s sound composition. No visuals. Just sound.
+      - Prepare 5-10 words to describe the piece. 
+      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+
+* READ AND WATCH:
+   * [The Science of Pop Music](https://www.dailymotion.com/video/x6fsdpg) | [Transcript](https://subsaga.com/bbc/documentaries/music/2017/the-secret-science-of-pop.html)
+      * Is the project successful? Will it ever be successful?
+      * Did you learn anything surprising about music through the data analysis?
+   * [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
+   * [Signing, Singing, Speaking: How Language Evolved](https://www.npr.org/templates/story/story.php?storyId=129155123)
+   * [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) - Focus on the last example: "But they sometimes behave so strangely."
+   * Introduction to the noise() function: [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
 
