@@ -11,7 +11,7 @@
    - Listening Examples
       - [Alexander Hamilton](https://www.youtube.com/watch?v=WNFf7nMIGnE)
       - [Space Odyssey 2001](https://www.youtube.com/watch?v=e-QFj59PON4)
-      - [Weightlifting](https://www.youtube.com/watch?v=8S4R8km54hs&feature=youtu.be&t=15&ab_channel=Olympic)
+      - [Weightlifting](https://www.youtube.com/watch?v=8S4R8km54hs&feature=youtu.be&t=15&ab_channel=Olympic) | [Slo-mo with music](https://drive.google.com/file/d/1NIHbO7qBAcAfeoInTJ8YYEhoIG54858d/view)
       - [O mio caro babbino](https://www.youtube.com/watch?v=RxZSP1Dc78Q&feature=youtu.be&t=50)
       - [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk&ab_channel=PDXPercussionGroup)
       - [Les Percussions de Kouroussa](https://www.youtube.com/watch?v=BdBRuHuUhJo&ab_channel=LesPercussionsdeKouroussa)
