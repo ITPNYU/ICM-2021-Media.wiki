@@ -6,7 +6,7 @@ ICM Section 06 • Meeting Thursdays 9:10AM - 11:40AM ET in Room 408
 - [Week 9 • Oct 28 • Video](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-06#week-9--oct-28--video)
 - [Week 10 • Nov 4 • Sound Analysis and Visualization](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-06#week-10--nov-4--sound-analysis-and-visualization)
 - [Week 11 • Nov 11 • Sound Synthesis](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-06#week-11--nov-11--sound-synthesis)
-- Week 12 • Nov 18 • Text / Data / Final Project Proposals
+- [Week 12 • Nov 18 • Text / Data / Final Project Proposals]()
 - Week 13 • Dec 2 • Final Project User Testing
 - Week 14 • Dec 9 • Final Project Presentations
 
@@ -203,3 +203,31 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4) | [Joiners by Dav
 - READ
     - Allison Parrish's tutorial on [Text and Type](https://creative-coding.decontextualize.com/text-and-type/)
     - Review these syllabus examples and tutorials for [Text](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/05_text.md) and [Data](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/06_data.md). We'll cover a couple topics, but you might want to go further with the materials posted here.
+
+## Week 12 • Nov 18 • Text / Data / Final Project Proposals
+**In class:**
+- Text
+- Data
+- Final project proposals
+- Discuss user testing for final projects
+
+**Examples:**
+- Text
+  - [Syllabus resources](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/05_text.md)
+  - Tutorials: Allison Parrish's [Text and Type](https://creative-coding.decontextualize.com/text-and-type/) | Carrie Wang's [Scrolling Text and Drawing the Text Array](https://carriesijiawang.com/3cc/)
+  - Code Examples: Alllison Parrish's [Interactive Type Examples](http://comptypo.decontextualize.com/public/interactive-demos.html) | Generative Design [P.3. Type Examples](http://www.generative-gestaltung.de/2/) (scroll down)
+  - Fonts: [Adding Google Web Fonts](https://github.com/processing/p5.js/wiki/Drawing-Text-Using-Web-Fonts) | [Uploading Custom Font Files](https://github.com/processing/p5.js/wiki/How-to-load-custom-fonts-to-p5.js-web-editor) | [Font Squirrel: Free Font Utopia](https://www.fontsquirrel.com/) | [The League of Movable Type](https://www.theleagueofmoveabletype.com/)
+  - p5 demos (links TBA):
+    - coming soon!
+  - Possible inspiration: [Type Dynamics by Lust](https://www.designboom.com/design/typedynamics-by-jurriaan-schroferlust-12-24-2013/) | [Text Rain by Romy Achituv & Camille Utterback](http://camilleutterback.com/projects/text-rain/) | [Legible City by Jeffrey Shaw and Dirk Groeneveld](https://www.jeffreyshawcompendium.com/portfolio/legible-city/) | [How to Make a Dadaist Poem](https://www.writing.upenn.edu/~afilreis/88v/tzara.html) | [The Oulipo Group’s Generative Word Games](https://hyperallergic.com/172995/the-oulipo-groups-generative-word-games/) | [Writing with the Machine with Robin Sloan](https://vimeo.com/232545219) | [Google Experiments AI + Writing Collection](https://experiments.withgoogle.com/collection/aiwriting)
+- Data & APIs
+  - [Syllabus resources](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/06_data.md)
+  - [Working with JSON](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON) | [JSON Formatter Chrome Extension](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en) | [Formatting and Validating JSON](https://jsonformatter.curiousconcept.com/#)
+  - Tutorials: [Coding Train Intro to Data and APIs](https://www.youtube.com/watch?v=rJaXOFfwGVw&feature=youtu.be&list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r) (includes working with Wordnik, NYTimes, Giphy, and Wikipedia APIs)
+  - Data Sources: [Static Corpora](https://github.com/dariusk/corpora/tree/master/data) | [Public APIs](https://github.com/public-apis/public-apis) | [Data is Plural](https://tinyletter.com/data-is-plural/archive) | You!
+  - p5 demos (links TBA):
+    - coming soon!
+  - Possible inspiration: [The Library of Missing Datasets by Mimi Onuoha](https://mimionuoha.com/the-library-of-missing-datasets) | [We Need Us by Julie Freeman](https://blog.ted.com/data-becomes-art-in-julie-freemans-we-need-us/) | [Listen to Wikipedia by Stephen LaPorte and Mahmoud Hashemi](http://listen.hatnote.com/) | [Dear Data by Giorgia Lupi and Stefanie Posavec ](http://giorgialupi.com/dear-data) | [Sleep Drawings by Laurie Frick](https://www.lauriefrick.com/sleepdrawings) | [Visual Essays by The Pudding](https://pudding.cool/) | [Parsons Students Design Data Visualizations with Met Open Access API](https://parsons.nyc/met-museum-2019/) [(about)](https://www.metmuseum.org/blogs/collection-insights/2020/met-api-parsons-data-visualization)  | [45 Ways to Communicate Two Quantities](https://en.rockcontent.com/blog/45-ways-to-communicate-two-quantities/)
+
+**Homework assignment due Wednesday, Dec 1, at 11:59pm:**
+- FINAL PROJECT • Create a working prototype of your final project to user test in class next week. Read the [Final Project Guidelines and Schedule](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ) for general considerations on user testing, the (tentative) format for next week, designing your testing sessions, as well as a framework for providing feedback on others’ projects.
