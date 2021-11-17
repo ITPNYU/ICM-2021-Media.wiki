@@ -241,12 +241,75 @@ I've also extraced the code [into this smaller web site](https://github.com/jht9
 
 ### [Week 11 Slides](https://docs.google.com/presentation/d/1Yoo_3xIhe0ksZPGdRihQgLE27K9CpSlPlJqdJtgLxFM/edit#slide=id.p)
 
+### Examples
+
+[Examples and insprition thanks to Ellen](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-06#week-11--nov-11--sound-synthesis)
+
+- p5 demos, Making notes:
+
+  - `yourSoundFile.rate()`, note ratios
+    - [Pitch Slider](https://editor.p5js.org/enickles/sketches/kV3sPUMaX)
+    - [Note Ratios Columns](https://editor.p5js.org/enickles/sketches/CD6EdHq3X)
+  - p5.Oscillator, note frequencies
+    - [Sine Wave Oscillator](https://editor.p5js.org/enickles/sketches/UTtSFolwq)
+    - [Different Wave Types](https://editor.p5js.org/enickles/sketches/PDdR3nCMo)
+    - [Note Frequencies Columns](https://editor.p5js.org/enickles/sketches/6jh-N5RXY)
+  - p5.Oscillator, note ratios
+    - [Melody using Random](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB)
+    - [Diatonic Melody](https://editor.p5js.org/icm4.0/sketches/mpq_6qLVe)
+    - [Random Diatonic Chords](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
+
+- p5 demos, Sound effects:
+
+  - p5.Envelope (ADSR)
+    - [With Oscillator](https://editor.p5js.org/enickles/sketches/Y7f8nKr_l)
+    - [With Sample](https://editor.p5js.org/enickles/sketches/naDH3d9hS)
+  - p5 effects
+    - [p5.Delay](https://editor.p5js.org/enickles/sketches/9ZPgG_lr5)
+    - [p5.Reverb](https://editor.p5js.org/enickles/sketches/O3BmSl6Zm)
+    - [p5.Distortion](https://editor.p5js.org/enickles/sketches/KHcDAExYk)
+    - [p5.Filter](https://editor.p5js.org/enickles/sketches/5uGLo3DSS)
+
+- p5 demos, Timing and patterns:
+
+  - frameCount and Modulo
+    - [MIDI Sequencer](https://editor.p5js.org/enickles/sketches/Z3tuXo9uB)
+    - [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
+    - [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V)
+    - [Shifting Syncopation Drum](https://editor.p5js.org/icm4.0/sketches/elIT5rHVV)
+  - p5.SoundLoop
+    - [Random Sample Sequencer](https://editor.p5js.org/enickles/sketches/FODaYyGa9)
+    - [Polyrhythm Sequencer](https://editor.p5js.org/enickles/sketches/SPoE-xaBG)
+
+- p5 demos, Other examples:
+  - [Record and Loop](https://editor.p5js.org/cassie/sketches/sPljTnaPI)
+  - [Granular Synthesis](https://editor.p5js.org/enickles/sketches/PoH3QwsI_)
+  - [Geometry as Rhythm](https://editor.p5js.org/icm4.0/sketches/uryD8XmJD) ([related video](https://www.youtube.com/watch?v=MwKtgDNyGYk))
+
+### Possible inspiration:
+
+- [jazz.computer](http://jazz.computer/)
+- [Plink by DinahMoe](http://dinahmoelabs.com/_plink/)
+- [Writing Music in Light](https://interlude.hk/writing-music-light/)
+- [Music Eclipticalis by Brian Foo](https://eclipticalis.brianfoo.com/)
+- [Listen to Wikipedia by Hatnote, Stephen LaPorte, and Mahmoud Hashemi](http://listen.hatnote.com/)
+- [Troupe-like in p5.js by Cassie Tarakajian](https://editor.p5js.org/cassie/sketches/YZHxZ9ffl) based on [Trope app by Brian Eno and Peter Chilvers](https://generativemusic.com/trope.html)
+- [Chrome Music Lab](https://musiclab.chromeexperiments.com/Experiments)
+- [Symphonies of the Planets by Joohyun Park](https://www.parkjoohyun.com/symphonies-of-the-planets)
+- PoseNet-related
+  - [Sidewalk Orchestra by Cristobal Valenzuela](https://www.youtube.com/watch?v=Sz0IXDZDiWc)
+  - [Code Music by Tero Parviainen](https://codepen.io/teropa/full/QxLrMp)
+  - [Body Beat by Vibert Thio](https://vibertthio.com/body-rhythm/)
+  - [Semi-Conductor](https://semiconductor.withgoogle.com/)
+  - [Body Synth](https://experiments.withgoogle.com/body-synth)
+
 **Homework assignment due Tuesday, Nov 23, at 11:59pm:**
 
 - FINAL PROJECT • Prepare a proposal for your final project.
   - Your final project is an open-ended creative project that builds off or is inspired by by the concepts in this class. It is an opportunity to push your abilities to produce something that utilizes what you have learned. There is no requirement to use a particular aspect of programming. Focus on an idea that excites you, and choose the best programming concepts and tools to help you realize it.
   - Read the [Final Project Guidelines and Schedule](https://docs.google.com/document/d/1UTrbQ0qlvYdcbJtarG1Xh98kiZksaUanVAT7j0ca2wU/edit#) for all the details, including how to prepare a proposal to share in class next week.
 - READ
+
   - Allison Parrish's tutorial
     - [Text and Type](https://creative-coding.decontextualize.com/text-and-type/)
   - Review these syllabus examples and tutorials for
