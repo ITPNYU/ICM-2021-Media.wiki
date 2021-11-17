@@ -7,8 +7,8 @@ ICM Section 02 • Meeting Wednesday 6:40pm - 9:10pm ET in Room 410
 - [Week 8 Images](#week-8-images)
 - [Week 9 Video](#week-9-video)
 - [Week 10 Sound Analysis](#week-10-sound-analysis)
+- [Week 11 Sound Synthesis](#week-11-sound-synthesis)
 <!--
-- [Week 11](#-week-11)
 - [Week 12](#-week-12)
 - [Week 13](#-week-13)
 - [Week 14](#-week-14) -->
@@ -195,8 +195,6 @@ I've also extraced the code [into this smaller web site](https://github.com/jht9
 
 ---
 
-#
-
 ## Week 10 Sound Analysis
 
 **Resources:**
@@ -228,6 +226,35 @@ I've also extraced the code [into this smaller web site](https://github.com/jht9
 - WATCH Coding Train Videos 17.6 and 17.7 ~26 min
   - [17.6: Sound Synthesis](https://www.youtube.com/watch?v=Bk8rLzzSink&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW&index=6)
   - [17.7: ADSR Envelope](https://www.youtube.com/watch?v=wUSva_BnedA&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW&index=7)
+
+---
+
+#
+
+## Week 11 Sound Synthesis
+
+**Resources:**
+
+- [Week 11 syllabus resources](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/04_sound.md)
+
+- [Sketches from class](https://editor.p5js.org/jht1493/sketches)
+
+### [Week 11 Slides](https://docs.google.com/presentation/d/1Yoo_3xIhe0ksZPGdRihQgLE27K9CpSlPlJqdJtgLxFM/edit#slide=id.p)
+
+**Homework assignment due Tuesday, Nov 23, at 11:59pm:**
+
+- FINAL PROJECT • Prepare a proposal for your final project.
+  - Your final project is an open-ended creative project that builds off or is inspired by by the concepts in this class. It is an opportunity to push your abilities to produce something that utilizes what you have learned. There is no requirement to use a particular aspect of programming. Focus on an idea that excites you, and choose the best programming concepts and tools to help you realize it.
+  - Read the [Final Project Guidelines and Schedule](https://docs.google.com/document/d/1UTrbQ0qlvYdcbJtarG1Xh98kiZksaUanVAT7j0ca2wU/edit#) for all the details, including how to prepare a proposal to share in class next week.
+- READ
+  - Allison Parrish's tutorial
+    - [Text and Type](https://creative-coding.decontextualize.com/text-and-type/)
+  - Review these syllabus examples and tutorials for
+
+    - [Text](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/05_text.md)
+    - [Data](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/06_data.md)
+
+    We'll cover a couple topics, but you might want to go further with the materials posted here.
 
 #
 
