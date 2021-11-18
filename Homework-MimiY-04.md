@@ -32,7 +32,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Persia & Xuan -- [WEEK 11 PROJECT](https://editor.p5js.org/jh7679/sketches/5IxwaDIT6)
-   * Cynthia & Sammy -- [OUR CODE](https://editor.p5js.org/swankynels/sketches/MGHnd8e3C), [Sammy Blog, just the technical aspects here](https://sammy-ray-blog1.tumblr.com/post/667948401593384961/week-11-icm-sound-project-wcynthia), [Sammy Blog, THOUGHTS](https://sammy-ray-blog1.tumblr.com/post/668042123838373888/icm-week-11-thoughts-on-the-music-code),[Cynthia Blog](https://cynthiaye.notion.site/Sound-Project-29a931ceda1947428c2a65e10a397301)
+   * Cynthia & Sammy -- [OUR CODE](https://editor.p5js.org/swankynels/sketches/MGHnd8e3C), [Sammy Blog, just the technical aspects here](https://sammy-ray-blog1.tumblr.com/post/667948401593384961/week-11-icm-sound-project-wcynthia), [Sammy Blog, THOUGHTS](https://sammy-ray-blog1.tumblr.com/post/668042123838373888/icm-week-11-thoughts-on-the-music-code), [Cynthia Blog](https://cynthiaye.notion.site/Sound-Project-29a931ceda1947428c2a65e10a397301)
    * Lynn & Doris -- [Week 11 Project: Sound](https://editor.p5js.org/siyangBai/sketches/RarosuHQn)
    * Sarah & Sophia - [Lofi rain drops](https://editor.p5js.org/sarahelix/sketches/HiPlO5X7i), [blog reflections](https://wp.nyu.edu/tischschoolofthearts-sarahelix/week-11-icm-sound-manipulation/)
 * Addison & Rockey -- [Making my Sound Dream(House) Come True](https://itpandmeaddisonworthington.wordpress.com/2021/11/17/icm-week-11-making-my-sound-dreamhouse-come-true/), [Dreamhouse](https://editor.p5js.org/AddisonWorthington/sketches/v4CoXp6Mh)
