@@ -39,7 +39,7 @@
    * Yiting & Erin --[SpacePuzzles](https://editor.p5js.org/Erintao/sketches/F9K3BuEvX), [Erin's Blog](https://erintao.com/Week11)
    * Sharan & Henry -- [Our Code](https://editor.p5js.org/sharandoss/sketches/UrxEnZ190), [Henry's Blog](https://henryxhexblog.notion.site/Week-10-Group-Project-2-a3f0595535234c978f180509b53f9b17), [Sharan's Blog ](https://wordpress.com/page/sharanmohanadoss.wordpress.com/6)
    * Lifei & Chengbo -- [Week 11 Project](https://editor.p5js.org/chengboxing/sketches/bLOX03VJP)
-   * Tuan & Gabe -- [W11: Sound] (https://editor.p5js.org/tuantinghuang/sketches/M1xoE8HKg), [W11 blog: Sound](https://wp.nyu.edu/tuan/icm-w11-sound/)
+   * Tuan & Gabe -- [w11: sound](https://editor.p5js.org/tuantinghuang/sketches/M1xoE8HKg), [blog w11: sound](https://wp.nyu.edu/tuan/icm-w11-sound/)
 
 ***
 
