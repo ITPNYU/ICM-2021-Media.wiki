@@ -38,7 +38,7 @@
    * Addison & Rockey -- [Making my Sound Dream(House) Come True](https://itpandmeaddisonworthington.wordpress.com/2021/11/17/icm-week-11-making-my-sound-dreamhouse-come-true/), [Dreamhouse](https://editor.p5js.org/AddisonWorthington/sketches/v4CoXp6Mh)
    * Yiting & Erin --[SpacePuzzles](https://editor.p5js.org/Erintao/sketches/F9K3BuEvX), [Erin's Blog](https://erintao.com/Week11)
    * Sharan & Henry -- [Our Code](https://editor.p5js.org/sharandoss/sketches/UrxEnZ190), [Henry's Blog](https://henryxhexblog.notion.site/Week-10-Group-Project-2-a3f0595535234c978f180509b53f9b17), [Sharan's Blog ](https://wordpress.com/page/sharanmohanadoss.wordpress.com/6)
-   * Lifei & Chengbo -- [Week 11 Project](https://editor.p5js.org/chengboxing/sketches/bLOX03VJP)
+   * Lifei & Chengbo -- [Week 11 Project](https://editor.p5js.org/lifeiwww/sketches/ydS5xMsD9)
    * Tuan & Gabe -- [W11: sound](https://editor.p5js.org/tuantinghuang/sketches/M1xoE8HKg), [Tuan's blog](https://wp.nyu.edu/tuan/icm-w11-sound/), [Gabe's blog](https://wp.nyu.edu/gw_itp/icm-sound-project/)
 
 ***
