@@ -217,16 +217,18 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4) | [Joiners by Dav
   - Tutorials: Allison Parrish's [Text and Type](https://creative-coding.decontextualize.com/text-and-type/) | Carrie Wang's [Scrolling Text and Drawing the Text Array](https://carriesijiawang.com/3cc/)
   - Code Examples: Alllison Parrish's [Interactive Type Examples](http://comptypo.decontextualize.com/public/interactive-demos.html) | Generative Design [P.3. Type Examples](http://www.generative-gestaltung.de/2/) (scroll down)
   - Fonts: [Adding Google Web Fonts](https://github.com/processing/p5.js/wiki/Drawing-Text-Using-Web-Fonts) | [Uploading Custom Font Files](https://github.com/processing/p5.js/wiki/How-to-load-custom-fonts-to-p5.js-web-editor) | [Font Squirrel: Free Font Utopia](https://www.fontsquirrel.com/) | [The League of Movable Type](https://www.theleagueofmoveabletype.com/)
-  - p5 demos (links TBA):
-    - coming soon!
+  - p5 demos:
+    - [Array vs String](https://editor.p5js.org/enickles/sketches/O1FHRUEg8) | [Scattered Characters](https://editor.p5js.org/enickles/sketches/50oBOx5dY) | [Dancing Characters](https://editor.p5js.org/enickles/sketches/aTlQ_MsJP) 
+    - [Random Lines - Story Starters](https://editor.p5js.org/enickles/sketches/xg8wsSH_n)
   - Possible inspiration: [Type Dynamics by Lust](https://www.designboom.com/design/typedynamics-by-jurriaan-schroferlust-12-24-2013/) | [Text Rain by Romy Achituv & Camille Utterback](http://camilleutterback.com/projects/text-rain/) | [Legible City by Jeffrey Shaw and Dirk Groeneveld](https://www.jeffreyshawcompendium.com/portfolio/legible-city/) | [How to Make a Dadaist Poem](https://www.writing.upenn.edu/~afilreis/88v/tzara.html) | [The Oulipo Group’s Generative Word Games](https://hyperallergic.com/172995/the-oulipo-groups-generative-word-games/) | [Writing with the Machine with Robin Sloan](https://vimeo.com/232545219) | [Google Experiments AI + Writing Collection](https://experiments.withgoogle.com/collection/aiwriting)
 - Data & APIs
   - [Syllabus resources](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/06_data.md)
   - [Working with JSON](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON) | [JSON Formatter Chrome Extension](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en) | [Formatting and Validating JSON](https://jsonformatter.curiousconcept.com/#)
   - Tutorials: [Coding Train Intro to Data and APIs](https://www.youtube.com/watch?v=rJaXOFfwGVw&feature=youtu.be&list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r) (includes working with Wordnik, NYTimes, Giphy, and Wikipedia APIs)
   - Data Sources: [Static Corpora](https://github.com/dariusk/corpora/tree/master/data) | [Public APIs](https://github.com/public-apis/public-apis) | [Data is Plural](https://tinyletter.com/data-is-plural/archive) | You!
-  - p5 demos (links TBA):
-    - coming soon!
+  - p5 demos:
+     - [JavaScript Object Literal vs JSON Data Format](https://editor.p5js.org/enickles/sketches/3bRe3JJqt) | [JSON Data File from Our Class](https://editor.p5js.org/enickles/sketches/410xvgXD7)
+    - Querying APIs [Open Trivia Database](https://editor.p5js.org/enickles/sketches/VRtIZ2uKR)
   - Possible inspiration: [The Library of Missing Datasets by Mimi Onuoha](https://mimionuoha.com/the-library-of-missing-datasets) | [We Need Us by Julie Freeman](https://blog.ted.com/data-becomes-art-in-julie-freemans-we-need-us/) | [Listen to Wikipedia by Stephen LaPorte and Mahmoud Hashemi](http://listen.hatnote.com/) | [Dear Data by Giorgia Lupi and Stefanie Posavec ](http://giorgialupi.com/dear-data) | [Sleep Drawings by Laurie Frick](https://www.lauriefrick.com/sleepdrawings) | [Visual Essays by The Pudding](https://pudding.cool/) | [Parsons Students Design Data Visualizations with Met Open Access API](https://parsons.nyc/met-museum-2019/) [(about)](https://www.metmuseum.org/blogs/collection-insights/2020/met-api-parsons-data-visualization)  | [45 Ways to Communicate Two Quantities](https://en.rockcontent.com/blog/45-ways-to-communicate-two-quantities/)
 
 **Homework assignment due Thursday, Dec 2, at 9:10am:**
