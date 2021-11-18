@@ -37,7 +37,7 @@
    * Sarah & Sophia - [Lofi rain drops](https://editor.p5js.org/sarahelix/sketches/HiPlO5X7i), [blog reflections](https://wp.nyu.edu/tischschoolofthearts-sarahelix/week-11-icm-sound-manipulation/)
 * Addison & Rockey -- [Making my Sound Dream(House) Come True](https://itpandmeaddisonworthington.wordpress.com/2021/11/17/icm-week-11-making-my-sound-dreamhouse-come-true/), [Dreamhouse](https://editor.p5js.org/AddisonWorthington/sketches/v4CoXp6Mh)
 * Yiting & Erin --[SpacePuzzles](https://editor.p5js.org/Erintao/sketches/F9K3BuEvX), [Erin's Blog](https://erintao.com/Week11)
-   * Sharan & Henry -- [Our Code](https://editor.p5js.org/sharandoss/sketches/UrxEnZ190), [Henry's Blog](https://henryxhexblog.notion.site/Week-10-Group-Project-2-a3f0595535234c978f180509b53f9b17)
+* Sharan & Henry -- [Our Code](https://editor.p5js.org/sharandoss/sketches/UrxEnZ190), [Henry's Blog](https://henryxhexblog.notion.site/Week-10-Group-Project-2-a3f0595535234c978f180509b53f9b17)
 ***
 
 ## Week 10
