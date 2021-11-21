@@ -32,6 +32,8 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Tony & Honglin -- [Woof Woof](https://editor.p5js.org/tonyli/sketches/NnYfISYeS)
+   * Lauren & Angel -- [Title of Blog Post](Link to Blog Post), [Nature Reveal](https://editor.p5js.org/angelmai301/sketches/8iR4SiZ-k)
+
 ***
 
 ## Week 10
