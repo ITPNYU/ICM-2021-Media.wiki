@@ -5,7 +5,7 @@
   - [Week 8. Pixels I](#Week-8-Pixels-I)
   - [Week 9. Pixels II](#Week-9-Pixels-II)
   - [Week 10. Sound I](#Week-10-Sound-I)
-  - Week 11. Sound II
+  - [Week 11. Sound II](#Week-11-Sound-II)
   - Week 12. Text
   - Week 13. Data
 
@@ -103,4 +103,20 @@ I will post all in-class examples, references and notes on this [shared document
    * [Signing, Singing, Speaking: How Language Evolved](https://www.npr.org/templates/story/story.php?storyId=129155123)
    * [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) - Focus on the last example: "But they sometimes behave so strangely."
    * Introduction to the noise() function: [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
+
+## Week 11. Sound II
+* RESOURCES:
+   - [Sound Part 2](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/04_sound.md)
+* DO:
+   - Work in pairs. Due next week. Create a 30-60s sound composition. Your main focus should be the sound, not the visuals. 
+      - Prepare 5-10 words to describe the piece. Listen to what you've made. Adjust your words. 
+      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+   - Random Ideas
+      - Record bits of spoken word and loop them to create music. See [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
+      - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
+      - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
+      - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.    
+
+* READ AND WATCH:
+   - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/05_text.md#tutorials)
 
