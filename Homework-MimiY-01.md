@@ -31,7 +31,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
-   * Tony Li & Honglin Cai -- [Woof Woof](https://editor.p5js.org/tonyli/sketches/NnYfISYeS)
+   * Tony & Honglin -- [Woof Woof](https://editor.p5js.org/tonyli/sketches/NnYfISYeS)
 ***
 
 ## Week 10
