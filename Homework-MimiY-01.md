@@ -34,7 +34,7 @@
    * Tony & Honglin -- [Woof Woof](https://editor.p5js.org/tonyli/sketches/NnYfISYeS)
    * Lauren & Angel -- [New York Revealed](https://laurenmchun.notion.site/Sound-Pt-2-a38d3df6a70e4b8bab6c20383c1dfcae), [Nature Reveal](https://editor.p5js.org/angelmai301/sketches/8iR4SiZ-k)
    * Vesper & Ruoxiao -- [Home-coming](https://editor.p5js.org/vesperguo/sketches/KrLlm6dVE), [vesper's blog](http://vesper-guo.com/wp-admin/post.php?post=1542&action=edit#:~:text=http%3A//vesper-guo,a%20new%20tab))
-   * Nunu & Oscar -- [[Zombie Fest]](https://editor.p5js.org/odurand13/sketches/340z_s3nC)
+   * Nunu & Oscar -- [Zombie Fest](https://editor.p5js.org/odurand13/sketches/340z_s3nC)
 
 ***
 
