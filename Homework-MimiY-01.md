@@ -33,7 +33,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Tony & Honglin -- [Woof Woof](https://editor.p5js.org/tonyli/sketches/NnYfISYeS)
    * Lauren & Angel -- [Title of Blog Post](Link to Blog Post), [Nature Reveal](https://editor.p5js.org/angelmai301/sketches/8iR4SiZ-k)
-   * Vesper & Ruoxiao -- [Home-coming](https://editor.p5js.org/vesperguo/sketches/KrLlm6dVE)
+   * Vesper & Ruoxiao -- [Home-coming](https://editor.p5js.org/vesperguo/sketches/KrLlm6dVE), [vesper's blog](http://vesper-guo.com/wp-admin/post.php?post=1542&action=edit#:~:text=http%3A//vesper-guo,a%20new%20tab))
 
 ***
 
