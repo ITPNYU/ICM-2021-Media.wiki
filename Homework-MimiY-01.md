@@ -32,7 +32,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Tony & Honglin -- [Woof Woof](https://editor.p5js.org/tonyli/sketches/NnYfISYeS) [blog](https://honglincaiicm.blogspot.com/2021/11/sound-project.html)
-   * Lauren & Angel -- [New York Revealed](https://laurenmchun.notion.site/Sound-Pt-2-a38d3df6a70e4b8bab6c20383c1dfcae), [Nature Reveal](https://editor.p5js.org/angelmai301/sketches/8iR4SiZ-k)
+   * Lauren & Angel -- [New York Revealed](https://laurenmchun.notion.site/Sound-Pt-2-a38d3df6a70e4b8bab6c20383c1dfcae), [Angel's Blog](https://angel-mai.com/2021/11/23/week-11-icm/), [Nature Reveal](https://editor.p5js.org/angelmai301/sketches/8iR4SiZ-k)
    * Vesper & Ruoxiao -- [Home-coming](https://editor.p5js.org/vesperguo/sketches/KrLlm6dVE), [vesper's blog](http://vesper-guo.com/wp-admin/post.php?post=1542&action=edit#:~:text=http%3A//vesper-guo,a%20new%20tab), [Week10 & Week11 Blog (Ruoxiao)](https://mangrove-ptarmigan-adb.notion.site/Week-10-Sound-Composition-c0bdf502c1484b72a7bfd4093c996d3f)
    * Nunu & Oscar -- [Zombie Fest](https://editor.p5js.org/odurand13/sketches/340z_s3nC), [Oscar's blog](https://amazing-marimba-d5b.notion.site/Week-11-Sound-Composition-e2515315bdc947989cb2bd2021d3b29a)
    * Olivia & Shanshan --[Just another day](https://editor.p5js.org/oliviayinjx/sketches/HmK5AD0_B), [Olivia's blog](https://wp.nyu.edu/oliviayinjx/icm-sound/)
