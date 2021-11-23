@@ -38,7 +38,7 @@
    * Olivia & Shanshan --[Just another day](https://editor.p5js.org/oliviayinjx/sketches/HmK5AD0_B), [Olivia's blog](https://wp.nyu.edu/oliviayinjx/icm-sound/)
    * Coco & Shuchen -- [The story in the Raindrops.](https://editor.p5js.org/MidnightCo1/sketches/opX8xeSMj), [Shuchen's Blog](https://confused-bronze-9f9.notion.site/Week10-11-Project-Sound-82a82f02e1644b4d9a534c577458bd8b)
    * Ophelia & Nana -- [Happy Birthday](https://editor.p5js.org/opheliaming/sketches/z0CGKOn7C), [Ophelia's Blog](https://www.opheliaming.com/icm/icm-p2)
-   * Cat & Josephine -- [Josephine's Blog Post](https://pw2257.wixsite.com/website/post/icm-assignment-week-11-sound), [Sketch](https://editor.p5js.org/josephinewang/sketches/TtiY3Rkur)
+   * Cat & Josephine -- [Josephine's Blog Post](https://pw2257.wixsite.com/website/post/icm-assignment-week-11-sound), [Cat's Blog Post](https://necessary-bedbug-b49.notion.site/Sounds-pt-2-24ba63ff033e4112a3736f9ac8323f6b),[Sketch](https://editor.p5js.org/josephinewang/sketches/TtiY3Rkur)
 
 
 ***
