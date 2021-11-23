@@ -37,7 +37,7 @@
    * Nunu & Oscar -- [Zombie Fest](https://editor.p5js.org/odurand13/sketches/340z_s3nC), [Oscar's blog](https://amazing-marimba-d5b.notion.site/Week-11-Sound-Composition-e2515315bdc947989cb2bd2021d3b29a)
    * Olivia & Shanshan --[Just another day](https://editor.p5js.org/oliviayinjx/sketches/HmK5AD0_B), [Olivia's blog](https://wp.nyu.edu/oliviayinjx/icm-sound/)
    * Coco & Shuchen -- [The story in the Raindrops.](https://editor.p5js.org/MidnightCo1/sketches/opX8xeSMj), [Shuchen's Blog](https://confused-bronze-9f9.notion.site/Week10-11-Project-Sound-82a82f02e1644b4d9a534c577458bd8b)
-   * Ophelia & Nana -- [Happy Birthday Ophelia version](https://editor.p5js.org/opheliaming/sketches/7AoAT14Ic), [Happy Birthday Nana version]()[Ophelia's Blog](https://www.opheliaming.com/icm/icm-p2),[Nana's Blog]()
+   * Ophelia & Nana -- [Happy Birthday Ophelia version](https://editor.p5js.org/opheliaming/sketches/7AoAT14Ic), [Happy Birthday Nana version](), [Ophelia's Blog](https://www.opheliaming.com/icm/icm-p2),[Nana's Blog]()
 
 
 ***
