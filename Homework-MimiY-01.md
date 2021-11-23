@@ -36,6 +36,7 @@
    * Vesper & Ruoxiao -- [Home-coming](https://editor.p5js.org/vesperguo/sketches/KrLlm6dVE), [vesper's blog](http://vesper-guo.com/wp-admin/post.php?post=1542&action=edit#:~:text=http%3A//vesper-guo,a%20new%20tab))
    * Nunu & Oscar -- [Zombie Fest](https://editor.p5js.org/odurand13/sketches/340z_s3nC), [Oscar's blog](https://amazing-marimba-d5b.notion.site/Week-11-Sound-Composition-e2515315bdc947989cb2bd2021d3b29a)
    * Olivia & Shanshan --[Just another day](https://editor.p5js.org/oliviayinjx/sketches/HmK5AD0_B), [Olivia's blog](https://wp.nyu.edu/oliviayinjx/icm-sound/)
+   * Coco & Shuchen -- [The story in the Raindrops.](https://editor.p5js.org/MidnightCo1/sketches/opX8xeSMj),[Shuchen's Blog](https://www.notion.so/Week10-11-Project-Sound-82a82f02e1644b4d9a534c577458bd8b)
 
 ***
 
