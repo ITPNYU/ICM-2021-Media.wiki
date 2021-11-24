@@ -323,6 +323,8 @@ I've also extraced the code [into this smaller web site](https://github.com/jht9
 
 ## Week 12 Text Data
 
+### [Week 12 Slides](https://docs.google.com/presentation/d/1tZSk6fsooD6t9YzSDBsC2-YQvZG5h8UKp825vg5QIdM/edit#slide=id.p)
+
 [Examples and inspiration thanks to Ellen](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-06#week-12--nov-18--text--data--final-project-proposals)
 
 ### Examples:
@@ -368,6 +370,6 @@ I've also extraced the code [into this smaller web site](https://github.com/jht9
 
 **Homework assignment due Wednesday, Dec 1:**
 
-- FINAL PROJECT • Create a working prototype of your final project to user test in our next class. Read the [Final Project Guidelines and Schedule](https://docs.google.com/document/d/1UTrbQ0qlvYdcbJtarG1Xh98kiZksaUanVAT7j0ca2wU/edit#).
+- FINAL PROJECT • Create a working prototype of your final project to user test in our next class. Read the [Final Project Guidelines and Schedule](https://docs.google.com/document/d/1UTrbQ0qlvYdcbJtarG1Xh98kiZksaUanVAT7j0ca2wU/edit#bookmark=id.4crwzgcqzegk).
 
 ---
