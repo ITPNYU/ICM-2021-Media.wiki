@@ -227,8 +227,6 @@ I've also extraced the code [into this smaller web site](https://github.com/jht9
   - [17.6: Sound Synthesis](https://www.youtube.com/watch?v=Bk8rLzzSink&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW&index=6)
   - [17.7: ADSR Envelope](https://www.youtube.com/watch?v=wUSva_BnedA&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW&index=7)
 
----
-
 #
 
 ## Week 11 Sound Synthesis
@@ -243,7 +241,7 @@ I've also extraced the code [into this smaller web site](https://github.com/jht9
 
 ### Examples
 
-[Examples and insprition thanks to Ellen](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-06#week-11--nov-11--sound-synthesis)
+[Examples and inspiration thanks to Ellen](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-06#week-11--nov-11--sound-synthesis)
 
 - p5 demos, Making notes:
 
@@ -306,7 +304,7 @@ I've also extraced the code [into this smaller web site](https://github.com/jht9
 **Homework assignment due Tuesday, Nov 23, at 11:59pm:**
 
 - FINAL PROJECT • Prepare a proposal for your final project.
-  - Your final project is an open-ended creative project that builds off or is inspired by by the concepts in this class. It is an opportunity to push your abilities to produce something that utilizes what you have learned. There is no requirement to use a particular aspect of programming. Focus on an idea that excites you, and choose the best programming concepts and tools to help you realize it.
+  - Your final project is an open-ended creative project that builds off or is inspired by the concepts in this class. It is an opportunity to push your abilities to produce something that utilizes what you have learned. There is no requirement to use a particular aspect of programming. Focus on an idea that excites you, and choose the best programming concepts and tools to help you realize it.
   - Read the [Final Project Guidelines and Schedule](https://docs.google.com/document/d/1UTrbQ0qlvYdcbJtarG1Xh98kiZksaUanVAT7j0ca2wU/edit#) for all the details, including how to prepare a proposal to share in class next week.
 - READ
 
@@ -320,5 +318,7 @@ I've also extraced the code [into this smaller web site](https://github.com/jht9
     We'll cover a couple topics, but you might want to go further with the materials posted here.
 
 #
+
+---
 
 ---
