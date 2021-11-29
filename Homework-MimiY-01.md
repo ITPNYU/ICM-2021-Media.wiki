@@ -162,3 +162,24 @@
    * [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (Don't worry about Rune.js example code.) | [Accompanying code examples written in p5.js](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
    * [Make your pictures beautiful with a touch of deep learning magic](https://towardsdatascience.com/make-your-pictures-beautiful-with-a-touch-of-machine-learning-magic-31672daa3032) v. [The Mona Lisa](https://en.wikipedia.org/wiki/Mona_Lisa)
    * [Introduction to Neural Networks and Pixel Analysis](https://www.youtube.com/watch?v=aircAruvnKk) (20 minutes, but be prepared to spend an hour. Don't try to watch on 2x speed.)
+
+***
+
+## Week 13: FINAL PRESENTATION!
+* RESOURCES FROM CLASS:
+   - [Data](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/06_data.md)
+   - [Markov Chain](https://editor.p5js.org/mimi/sketches/iMk26bcC2)
+   - [Teachable Machine](https://editor.p5js.org/icm4.0/sketches/L_SiPZS5O)
+
+* DO: 
+   - Your final presentation! You can take something you did earlier this semester and expand it. You can scratch a new itch. You can make a Frankenstein project by combining earlier code. Remember it is still a 1-week assignment.
+   - Prepare a 5 minute presentation to demonstrate what your project does that emphasizes its computational aspects. 
+      - How did "coding" this project make it different from doing it in software? 
+      - You don't have to explain the whole thing. Pick one algorithm you wrote and deconstruct it for us.
+      - If your project is interactive, please be prepared to have someone else in the class interact with it to demo.
+      - If your project can only be demo'd outside of class, please show a short video (< 2 minutes) of the experience. 
+   - Post documentation in the form of a blog post. Ideally something visual, some written thoughts, and code. How do you feel about WHY you want to use code in your work now compared with the beginning of the semester? If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!). If it is a collaboration, please describe your contribution to the project.
+   - [Q&A about final presentations](https://github.com/ITPNYU/ICM-2020-Media/wiki/Mimi-Q&A-Final-Presentation)
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
