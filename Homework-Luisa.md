@@ -6,7 +6,7 @@
   - [Week 9. Pixels II](#Week-9-Pixels-II)
   - [Week 10. Sound I](#Week-10-Sound-I)
   - [Week 11. Sound II](#Week-11-Sound-II)
-  - Week 12. Text
+  - [Week 12. Text](#Week-12-Text)
   - Week 13. Data
 
 ## Guidelines
@@ -119,4 +119,22 @@ I will post all in-class examples, references and notes on this [shared document
 
 * READ AND WATCH:
    - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/05_text.md#tutorials)
+
+## Week 12. Text
+
+* RESOURCES:
+   - [Text](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/05_text.md)
+
+* READ AND WATCH:
+   - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
+      * What does it mean to understanding something?
+   - Watch [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
+
+* ADDITIONAL RESOURCES
+   * [Comparative word frequency analysis to find unique keywords.](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/05_text.md#going-further)
+   * [Tutorials on how to get data from web services.](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_data.md#data-apis-and-json)
+
+* DO:
+   - [Complete this Worksheet](https://docs.google.com/document/d/1BeE9dYP3SkY0Q4RhsD95kOkEHnvhNrZuEDg01nGYbts/edit)
+   - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
 
