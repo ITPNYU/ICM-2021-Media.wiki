@@ -168,13 +168,14 @@
 ## Week 13: FINAL PRESENTATION!
 * RESOURCES FROM CLASS:
    - [Data](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/06_data.md)
-   - [Markov Chain](https://editor.p5js.org/mimi/sketches/iMk26bcC2)
-   - [Teachable Machine](https://editor.p5js.org/icm4.0/sketches/L_SiPZS5O)
+   - [Markov Chain](https://editor.p5js.org/icm4.0/sketches/r1xCJZl7Z)
+   - [Mitten versus Keys](https://editor.p5js.org/icm4.0/sketches/3oNgRCa6l) | [Teachable Machine](https://teachablemachine.withgoogle.com/train/image)
 
 * DO: 
    - Your final presentation! You can take something you did earlier this semester and expand it. You can scratch a new itch. You can make a Frankenstein project by combining earlier code. Remember it is still a 1-week assignment.
-   - Prepare a 5 minute presentation to demonstrate what your project does that emphasizes its computational aspects. 
-      - How did "coding" this project make it different from doing it in software? 
+   - Prepare a 5-10 minute presentation to demonstrate what your project does that emphasizes its computational aspects. 
+      - Break down 1 algorithm in your code for us. Explain how it works. (It can be 1 line of code.)
+      - Big Question to Think About: How did "coding" this project help you understand what you were doing in a different way? 
       - You don't have to explain the whole thing. Pick one algorithm you wrote and deconstruct it for us.
       - If your project is interactive, please be prepared to have someone else in the class interact with it to demo.
       - If your project can only be demo'd outside of class, please show a short video (< 2 minutes) of the experience. 
