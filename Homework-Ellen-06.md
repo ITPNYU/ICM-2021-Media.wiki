@@ -7,7 +7,7 @@ ICM Section 06 • Meeting Thursdays 9:10AM - 11:40AM ET in Room 408
 - [Week 10 • Nov 4 • Sound Analysis and Visualization](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-06#week-10--nov-4--sound-analysis-and-visualization)
 - [Week 11 • Nov 11 • Sound Synthesis](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-06#week-11--nov-11--sound-synthesis)
 - [Week 12 • Nov 18 • Text / Data / Final Project Proposals](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-06#week-12--nov-18--text--data--final-project-proposals)
-- Week 13 • Dec 2 • Final Project User Testing
+- [Week 13 • Dec 2 • Final Project User Testing]()
 - Week 14 • Dec 9 • Final Project Presentations
 
 ---
@@ -233,3 +233,20 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4) | [Joiners by Dav
 
 **Homework assignment due Thursday, Dec 2, at 9:10am:**
 - FINAL PROJECT • Create a working prototype of your final project to user test in our next class. Read the [Final Project Guidelines and Schedule](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ) for general considerations on user testing, the (tentative) format for next week, designing your testing sessions, as well as a framework for providing feedback on others’ projects.
+
+**Homework assignment due Thursday, Dec 2, at the start of class:**
+- FINAL PROJECT • Create a working prototype of your final project to user test in class next week. Read the [Final Project Guidelines and Schedule](https://drive.google.com/drive/u/0/folders/1wGaH-vVyCOb7g1at6EEAXJnE08uL0jIQ) for general considerations on user testing, the (tentative) format for next week, designing your testing sessions, as well as a framework for providing feedback on others’ projects.
+  
+## Week 13 • Dec 2 • Final Project User Testing
+**In Class**
+- Group 1 creators
+- Group 2 creators
+- Group 3 creators
+- Discuss final project presentations
+
+**Homework assignment due Thursday, Dec 9, at the start of class:**
+- COURSE EVALUATION (also available via Albert)
+  - [ICM Section 6 — Full Semester (CODE + MEDIA)](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1218/22624/T_ITP/10 ) 
+  - [ICM Section 6 — Second Half (MEDIA)](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1218/22665/T_ITP/10 )
+- FINAL PROJECT • Complete your final project, document it in a blog post, and prepare to share the project in class. Review the [Final Project Guidelines and Schedule](https://docs.google.com/document/d/11VRqUWU-B5_b-rFH3c7b8xPxkMAA2GmH7EzjsWsgKsA/edit) for details.
+    - [Submit your post here.](https://docs.google.com/document/d/11VRqUWU-B5_b-rFH3c7b8xPxkMAA2GmH7EzjsWsgKsA/edit)
