@@ -9,6 +9,7 @@ ICM Section 02 • Meeting Wednesday 6:40pm - 9:10pm ET in Room 410
 - [Week 10 Sound Analysis](#week-10-sound-analysis)
 - [Week 11 Sound Synthesis](#week-11-sound-synthesis)
 - [Week 12 Text Data](#week-12-text-data)
+- [Week 13 prototype presentation](#week-13-prototype-presentation)
 <!--
 - [Week 13](#-week-13)
 - [Week 14](#-week-14) -->
@@ -317,8 +318,6 @@ I've also extraced the code [into this smaller web site](https://github.com/jht9
 
     We'll cover a couple topics, but you might want to go further with the materials posted here.
 
----
-
 #
 
 ## Week 12 Text Data
@@ -371,5 +370,19 @@ I've also extraced the code [into this smaller web site](https://github.com/jht9
 **Homework assignment due Wednesday, Dec 1:**
 
 - FINAL PROJECT • Create a working prototype of your final project to user test in our next class. Read the [Final Project Guidelines and Schedule](https://docs.google.com/document/d/1UTrbQ0qlvYdcbJtarG1Xh98kiZksaUanVAT7j0ca2wU/edit#bookmark=id.4crwzgcqzegk).
+
+---
+
+#
+
+## Week 13 prototype presentation
+
+### [Week 13 Slides]()
+
+**Homework assignment due Wednesday, Dec 8:**
+
+- FINAL PROJECT Presentation. Read the [Final Project Guidelines and Schedule](https://docs.google.com/document/d/1UTrbQ0qlvYdcbJtarG1Xh98kiZksaUanVAT7j0ca2wU/edit#bookmark=id.461ggo2vcz9v).
+
+#
 
 ---
