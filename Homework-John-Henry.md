@@ -377,7 +377,7 @@ I've also extraced the code [into this smaller web site](https://github.com/jht9
 
 ## Week 13 prototype presentation
 
-### [Week 13 Slides]()
+### [Week 13 Slides](https://docs.google.com/presentation/d/12Z-uV6DCuV3OnU-CyDSMrVb0VrFZWVU-8-fAMmsMjro/edit#slide=id.p)
 
 **Homework assignment due Wednesday, Dec 8:**
 
