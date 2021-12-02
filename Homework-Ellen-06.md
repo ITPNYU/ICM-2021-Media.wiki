@@ -242,7 +242,18 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4) | [Joiners by Dav
 - Group 1 creators
 - Group 2 creators
 - Group 3 creators
+- Glitch.com demos
 - Discuss final project presentations
+
+**Examples**
+- [Glitch.com](https://glitch.com) new project setup:
+  - Create an account (free!)
+  - New Project > Find More > Website: Blank Website
+  - Add a link to the p5 library to the index.html page (HINT: grab the script tags from an index.html file in a p5 web editor sketch)
+- Glitch examples:
+  - [Project with just animation](https://glitch.com/edit/#!/p5-example-columns)
+  - [Project with animation, images, and sound](https://glitch.com/edit/#!/p5-example-coinbubbles)
+  - [Project with multiple pages](https://glitch.com/edit/#!/p5-example-multiple-pages)
 
 **Homework assignment due Thursday, Dec 9, at the start of class:**
 - COURSE EVALUATION (also available via Albert)
