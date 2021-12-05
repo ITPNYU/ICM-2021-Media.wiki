@@ -7,7 +7,7 @@
   - [Week 10. Sound I](#Week-10-Sound-I)
   - [Week 11. Sound II](#Week-11-Sound-II)
   - [Week 12. Text](#Week-12-Text)
-  - Week 13. Data
+  - [Week 13. Data](#Week-13-Data)
 
 ## Guidelines
 
@@ -137,4 +137,19 @@ I will post all in-class examples, references and notes on this [shared document
 * DO:
    - [Complete this Worksheet](https://docs.google.com/document/d/1BeE9dYP3SkY0Q4RhsD95kOkEHnvhNrZuEDg01nGYbts/edit)
    - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
+
+## Week 13: Data
+* RESOURCES:
+   - [Data](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/06_data.md)
+
+* DO: 
+   - Your final presentation! You can take something you did earlier this semester and expand it. You can scratch a new itch. You can make a Frankenstein project by combining earlier code. Remember it is still a 1-week assignment.
+   - Prepare a 5-10 minute presentation to demonstrate what your project does that emphasizes its computational aspects. 
+      - Break down 1 algorithm in your code for us. Explain how it works. (It can be 1 line of code.)
+      - Big Question to Think About: How did "coding" this project help you understand what you were doing in a different way? 
+      - You don't have to explain the whole thing. Pick one algorithm you wrote and deconstruct it for us.
+      - If your project is interactive, please be prepared to have someone else in the class interact with it to demo what it does.
+      - If your project can only be demo'd outside of class, please show a short video (< 2 minutes) of the experience. 
+      - If your project was a collaboration, explain what you did.
+   - Post documentation in the form of a blog post. Ideally something visual, some written thoughts, and code. How do you feel about WHY you want to use code in your work now compared with the beginning of the semester? If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!). If it is a collaboration, please describe your contribution to the project.
 
