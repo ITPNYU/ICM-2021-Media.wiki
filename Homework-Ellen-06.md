@@ -254,7 +254,7 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4) | [Joiners by Dav
 
 **Homework assignment due Thursday, Dec 9, at the start of class:**
 - COURSE EVALUATION (also available via Albert)
-  - [ICM Section 6 — Full Semester (CODE + MEDIA)](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1218/22624/T_ITP/10 ) 
-  - [ICM Section 6 — Second Half (MEDIA)](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1218/22665/T_ITP/10 )
+  - [ICM Section 6 — Full Semester (CODE + MEDIA)](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1218/22624/T_ITP/10) 
+  - [ICM Section 6 — Second Half (MEDIA)](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1218/22665/T_ITP/10)
 - FINAL PROJECT • Complete your final project, document it in a blog post, and prepare to share the project in class. Review the [Final Project Guidelines and Schedule](https://docs.google.com/document/d/11VRqUWU-B5_b-rFH3c7b8xPxkMAA2GmH7EzjsWsgKsA/edit) for details.
     - [Submit your post here.](https://docs.google.com/document/d/11VRqUWU-B5_b-rFH3c7b8xPxkMAA2GmH7EzjsWsgKsA/edit)
