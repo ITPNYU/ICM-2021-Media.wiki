@@ -7,7 +7,7 @@ ICM Section 07 • Meeting Mondays 12:20PM - 2:50PM ET in Room 410
 - [Week 10 • Nov 15 • Sound Analysis and Visualization](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-07#week-10--nov-15--sound-analysis-and-visualization)
 - [Week 11 • Nov 22 • Sound Synthesis](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-07#week-11--nov-22--sound-synthesis)
 - [Week 12 • Nov 29 • Text / Data / Final Project Proposals](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-07#week-12--nov-29--text--data--final-project-proposals)
-- Week 13 • Dec 6 • Final Project User Testing
+- [Week 13 • Dec 6 • Final Project User Testing]()
 - Week 14 • Dec 13 • Final Project Presentations
 
 ---
@@ -233,3 +233,17 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4) | [Joiners by Dav
 
 **Homework assignment due Monday, Dec 6, at 12:20pm:**
 - FINAL PROJECT • Create a working prototype of your final project to user test in our next class. Read the [Final Project Guidelines and Schedule](https://drive.google.com/drive/u/0/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF) for general considerations on user testing, the (tentative) format for next week, designing your testing sessions, as well as a framework for providing feedback on others’ projects.
+
+## Week 13 • Dec 6 • Final Project User Testing
+**In Class**
+- Round 1
+- Round 2
+- Round 3
+- Discuss final project presentations
+
+**Homework assignment due Monday, Dec 13, at the start of class:**
+- COURSE EVALUATION (also available via Albert)
+  - [ICM Section 7 — Full Semester (CODE + MEDIA)](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1218/22625/T_ITP/10) 
+  - [ICM Section 7 — Second Half (MEDIA)](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1218/22666/T_ITP/10)
+- FINAL PROJECT • Complete your final project, document it in a blog post, and prepare to share the project in class. Review the [Final Project Guidelines and Schedule](https://drive.google.com/drive/u/0/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF) for details.
+    - [Submit your post here.](https://drive.google.com/drive/u/0/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF)
