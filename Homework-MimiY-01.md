@@ -17,6 +17,7 @@
 
 #### Homework Links
    * Angel -- [~Final Project](https://angel-mai.com/2021/12/06/week-13-icm-final-project/), [A Particular Sound Wave](https://editor.p5js.org/angelmai301/sketches/f2sqrygeN), [Fullscreen](https://editor.p5js.org/angelmai301/full/f2sqrygeN)
+* Ophelia (Ming) -- [~Final Project](https://www.opheliaming.com/icm/icm-p3), [What do I learn at ITP fall 2021](https://editor.p5js.org/opheliaming/sketches/l6rjECFpd)
 
 ***
 
