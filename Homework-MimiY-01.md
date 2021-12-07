@@ -22,6 +22,7 @@
 * Honglin Cai -- [final](https://editor.p5js.org/HonglinCai/full/dnaiTEJ0o) [code](https://editor.p5js.org/HonglinCai/sketches/dnaiTEJ0o)
 * Olivia -- [Final Project](https://wp.nyu.edu/oliviayinjx/icm-final/), [Fullscreen](https://editor.p5js.org/oliviayinjx/full/eP7WChi5n), [Code](https://editor.p5js.org/oliviayinjx/sketches/eP7WChi5n)
 * vesper -- [final project - window window window](https://editor.p5js.org/vesperguo/full/10THEHZsy), [blog](http://vesper-guo.com/2021/12/06/icm-final/)
+* Yang Xu (Nunu) -- [[Final]](https://editor.p5js.org/nunuyangxu/full/88UvG3p9T)
 
 
 ***
