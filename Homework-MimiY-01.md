@@ -29,6 +29,7 @@
 * Coco Ma -- [Music Box](https://editor.p5js.org/MidnightCo1/sketches/E8Lu7jwIR)
 *Cat Dinh -- [Sous Chef Game](https://editor.p5js.org/cdd8545/sketches/8Wny3wIg7), [Vimeo] (https://vimeo.com/653958947)
 * Shanshan Bai -- [ECO](https://editor.p5js.org/baiss33/full/FDr9oRQ69)
+* Josephine -- [Spectrum](https://editor.p5js.org/josephinewang/sketches/88DJKE2jQ)
 
 
 ***
