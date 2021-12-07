@@ -26,6 +26,7 @@
 * Shuchen Xu -- [Water](https://editor.p5js.org/sh00chen/full/hGqP3tjYp) , [Blog](https://confused-bronze-9f9.notion.site/Final-Project_Drink-75686b77af7d431eb680a5c3e7d8830f)
 * Ruoxiao Sun -- [Waste Sorting System](https://editor.p5js.org/Mollysun99/full/z9adV7rA4) , [Final Project Blog](https://mangrove-ptarmigan-adb.notion.site/Week-13-Final-Project-Waste-Sorting-System-4fd75b88b60045c88a8565b0516c048f)
 * Coco Ma -- [Music Box](https://editor.p5js.org/MidnightCo1/sketches/E8Lu7jwIR)
+*Cat Dinh -- [Sous Chef Game](https://editor.p5js.org/cdd8545/sketches/8Wny3wIg7)
 
 
 ***
