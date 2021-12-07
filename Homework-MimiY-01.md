@@ -21,7 +21,7 @@
 * Toni & Oscar -- [[Final project]](https://www.notion.so/Final-Project-Sound-with-sensors-6e5c23c4d735496989a81cbe68ed92c6)
 * Honglin Cai -- [final](https://editor.p5js.org/HonglinCai/full/dnaiTEJ0o) [code](https://editor.p5js.org/HonglinCai/sketches/dnaiTEJ0o)
 * Olivia -- [Final Project](https://wp.nyu.edu/oliviayinjx/icm-final/), [Fullscreen](https://editor.p5js.org/oliviayinjx/full/eP7WChi5n), [Code](https://editor.p5js.org/oliviayinjx/sketches/eP7WChi5n)
-* vesper -- [final project - window window window](https://editor.p5js.org/vesperguo/full/10THEHZsy), [blog](http://vesper-guo.com/2021/12/06/icm-final/(opens in a new tab))
+* vesper -- [final project - window window window](https://editor.p5js.org/vesperguo/full/10THEHZsy), [blog](http://vesper-guo.com/2021/12/06/icm-final/)
 
 
 ***
