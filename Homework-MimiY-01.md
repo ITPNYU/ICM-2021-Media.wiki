@@ -24,7 +24,7 @@
 * vesper -- [final project - window window window](https://editor.p5js.org/vesperguo/full/10THEHZsy), [blog](http://vesper-guo.com/2021/12/06/icm-final/)
 * Yang Xu (Nunu) -- [Final](https://editor.p5js.org/nunuyangxu/full/88UvG3p9T), [blog](https://www.nunuxu.com/post/icm-final)
 * Shuchen Xu -- [Water](https://editor.p5js.org/sh00chen/full/hGqP3tjYp) , [Blog](https://confused-bronze-9f9.notion.site/Final-Project_Drink-75686b77af7d431eb680a5c3e7d8830f)
-* Ruoxiao Sun -- [Waste Sorting System]() , [Final Project Blog]()
+* Ruoxiao Sun -- [Waste Sorting System](https://editor.p5js.org/Mollysun99/full/z9adV7rA4) , [Final Project Blog](https://mangrove-ptarmigan-adb.notion.site/Week-13-Final-Project-Waste-Sorting-System-4fd75b88b60045c88a8565b0516c048f)
 
 
 ***
