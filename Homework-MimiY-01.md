@@ -27,6 +27,7 @@
 * Ruoxiao Sun -- [Waste Sorting System](https://editor.p5js.org/Mollysun99/full/z9adV7rA4) , [Final Project Blog](https://mangrove-ptarmigan-adb.notion.site/Week-13-Final-Project-Waste-Sorting-System-4fd75b88b60045c88a8565b0516c048f)
 * Coco Ma -- [Music Box](https://editor.p5js.org/MidnightCo1/sketches/E8Lu7jwIR)
 *Cat Dinh -- [Sous Chef Game](https://editor.p5js.org/cdd8545/sketches/8Wny3wIg7), [Vimeo] (https://vimeo.com/653958947)
+* Shanshan Bai -- [ECO](https://editor.p5js.org/baiss33/full/FDr9oRQ69)
 
 
 ***
