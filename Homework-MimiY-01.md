@@ -19,6 +19,7 @@
    * Angel -- [~Final Project](https://angel-mai.com/2021/12/06/week-13-icm-final-project/), [A Particular Sound Wave](https://editor.p5js.org/angelmai301/sketches/f2sqrygeN), [Fullscreen](https://editor.p5js.org/angelmai301/full/f2sqrygeN)
 * Ophelia (Ming) -- [~Final Project](https://www.opheliaming.com/icm/icm-p3), [What do I learn at ITP fall 2021](https://editor.p5js.org/opheliaming/sketches/l6rjECFpd)
 * Toni & Oscar -- [[Final project]](https://www.notion.so/Final-Project-Sound-with-sensors-6e5c23c4d735496989a81cbe68ed92c6)
+* Honglin Cai -- [final](https://editor.p5js.org/HonglinCai/full/dnaiTEJ0o)
 
 ***
 
