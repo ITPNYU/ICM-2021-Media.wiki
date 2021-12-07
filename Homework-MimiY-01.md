@@ -30,7 +30,7 @@
 *Cat Dinh -- [Sous Chef Game](https://editor.p5js.org/cdd8545/sketches/8Wny3wIg7), [Vimeo] (https://vimeo.com/653958947)
 * Shanshan Bai -- [ECO](https://editor.p5js.org/baiss33/full/FDr9oRQ69)
 * Josephine -- [Spectrum](https://editor.p5js.org/josephinewang/sketches/88DJKE2jQ)
-* Lauren Chun -- [Planting](https://lmchun.github.io/p5/poppy_rain/index.html) [Blog](https://laurenmchun.notion.site/Pt-3-Poppy-Presentation-2dd5071fdac54e94a247af81629340ec)
+* Lauren Chun -- [Planting](https://lmchun.github.io/p5/poppy_rain/index.html) | [Blog](https://laurenmchun.notion.site/Pt-3-Poppy-Presentation-2dd5071fdac54e94a247af81629340ec)
 
 ***
 
