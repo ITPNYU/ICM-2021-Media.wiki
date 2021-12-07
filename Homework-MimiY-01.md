@@ -20,7 +20,7 @@
 * Ophelia (Ming) -- [~Final Project](https://www.opheliaming.com/icm/icm-p3), [What do I learn at ITP fall 2021](https://editor.p5js.org/opheliaming/sketches/l6rjECFpd)
 * Toni & Oscar -- [[Final project]](https://www.notion.so/Final-Project-Sound-with-sensors-6e5c23c4d735496989a81cbe68ed92c6)
 * Honglin Cai -- [final](https://editor.p5js.org/HonglinCai/full/dnaiTEJ0o) [code](https://editor.p5js.org/HonglinCai/sketches/dnaiTEJ0o)
-* Olivia -- [~Final Project](https://wp.nyu.edu/oliviayinjx/icm-final/), [Fullscreen](https://editor.p5js.org/oliviayinjx/full/eP7WChi5n)
+* Olivia -- [Final Project](https://wp.nyu.edu/oliviayinjx/icm-final/), [Fullscreen](https://editor.p5js.org/oliviayinjx/full/eP7WChi5n),[Code](https://editor.p5js.org/oliviayinjx/sketches/eP7WChi5n)
 
 ***
 
