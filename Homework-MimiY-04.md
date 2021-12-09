@@ -24,7 +24,7 @@
    * Erin & Doris --[Final Project](https://editor.p5js.org/ddong819/sketches/Eo8ipOI0P), [Full Screen](https://editor.p5js.org/ddong819/full/Eo8ipOI0P)
    * Henry & Cynthia --[Final Project](https://editor.p5js.org/shuhao0218/sketches/0POdJ7pqV), [Full Screen](https://editor.p5js.org/shuhao0218/full/0POdJ7pqV)
    * Chengbo -- [Final Project](https://editor.p5js.org/chengboxing/sketches/ClwHAUpum), [Full Screen](https://editor.p5js.org/chengboxing/full/ClwHAUpum)
-   * Tuan & Gabe --[Tuan's Blog](https://wp.nyu.edu/tuan/icm-w14-final/), [Final Project](https://editor.p5js.org/tuantinghuang/sketches/B2e-aS6Dt)
+   * Tuan & Gabe --[Tuan's Blog](https://wp.nyu.edu/tuan/icm-w14-final/), [Final Project](https://editor.p5js.org/tuantinghuang/sketches/B2e-aS6Dt), [Final v2](https://editor.p5js.org/gwarshaw/sketches/j_rQO5Brh), [Final v2 - w/ Posenet](https://editor.p5js.org/gwarshaw/sketches/4Ty9bHP5I)
    * Sammy :) -- [Blog Post](https://sammy-ray-blog1.tumblr.com/post/670103189603893248/icm-final-vintage-art-generator), [Vintage Compy Art](https://editor.p5js.org/swankynels/sketches/S93hjOacg), [Full Scween](https://editor.p5js.org/swankynels/full/S93hjOacg)
    * Xuan -- [Final Project](https://editor.p5js.org/jh7679/sketches/mnzX2BoyS), [Full Screen](https://editor.p5js.org/jh7679/full/mnzX2BoyS)
    * Lynn -- [Final Project](https://editor.p5js.org/siyangBai/sketches/PhlYCsEdi), [Full Screen](https://editor.p5js.org/siyangBai/full/PhlYCsEdi)
