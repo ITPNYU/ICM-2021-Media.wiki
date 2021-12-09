@@ -8,7 +8,7 @@ ICM Section 06 • Meeting Thursdays 9:10AM - 11:40AM ET in Room 408
 - [Week 11 • Nov 11 • Sound Synthesis](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-06#week-11--nov-11--sound-synthesis)
 - [Week 12 • Nov 18 • Text / Data / Final Project Proposals](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-06#week-12--nov-18--text--data--final-project-proposals)
 - [Week 13 • Dec 2 • Final Project User Testing](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-06#week-13--dec-2--final-project-user-testing)
-- Week 14 • Dec 9 • Final Project Presentations
+- [Week 14 • Dec 9 • Final Project Presentations](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-06#week-14--dec-9--final-project-presentations-)
 
 ---
 
