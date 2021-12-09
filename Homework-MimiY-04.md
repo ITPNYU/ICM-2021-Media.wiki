@@ -18,7 +18,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
    * Persia -- [12-07-2021-ICM](https://peixian-wu.com/12-07-2021-ICM), [Final project- PX](https://editor.p5js.org/1375625397/sketches/-T4u_n1Wu), [Fullscreen](https://editor.p5js.org/1375625397/full/-T4u_n1Wu) I don't know why the music couldn't play automatically so the play should be started by mousePressed
-   * Sarah --[ICM final sketch ](https://editor.p5js.org/sarahelix/sketches/SEPk1cq2F), [Fullscreen](https://editor.p5js.org/sarahelix/full/SEPk1cq2F)
+   * Sarah --[Sarah's ICM Final ](https://wp.nyu.edu/tischschoolofthearts-sarahelix/icm-final-project/),[ICM final sketch ](https://editor.p5js.org/sarahelix/sketches/SEPk1cq2F), [Fullscreen](https://editor.p5js.org/sarahelix/full/SEPk1cq2F)
 ***
 
 ## Week 12
