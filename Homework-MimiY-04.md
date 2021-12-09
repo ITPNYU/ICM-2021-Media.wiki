@@ -22,7 +22,7 @@
    * Lifei--[ICM Final ](https://lifeiwang.com/introduction-to-computational-media/magic-mirror),[ICM final sketch](https://editor.p5js.org/lifeiwww/sketches/yjnISABu5), [2player version](https://editor.p5js.org/lifeiwww/sketches/kpx0h3UvT),[fullscreen](https://editor.p5js.org/lifeiwww/full/yjnISABu5)
    * Yiting --[Interactive Flow Field](https://yz7720.wixsite.com/website/post/interactive-flow-field-icm-final-project),[ICM final sketch ](https://editor.p5js.org/yz7720/sketches/Fnjn_QsBK), [Fullscreen](https://editor.p5js.org/yz7720/full/Fnjn_QsBK)
    * Erin & Doris --[Final Project](https://editor.p5js.org/ddong819/sketches/Eo8ipOI0P), [Full Screen](https://editor.p5js.org/ddong819/full/Eo8ipOI0P)
-   * Henry & Cynthia --[Final Project](https://editor.p5js.org/shuhao0218/sketches/xQemYT_7U), [Full Screen]
+   * Henry & Cynthia --[Final Project](https://editor.p5js.org/shuhao0218/sketches/0POdJ7pqV), [Full Screen](https://editor.p5js.org/shuhao0218/full/0POdJ7pqV)
    * Chengbo -- [Final Project](https://editor.p5js.org/chengboxing/sketches/ClwHAUpum), [Full Screen](https://editor.p5js.org/chengboxing/full/ClwHAUpum)
    * Tuan & Gabe --[Tuan's Blog](https://wp.nyu.edu/tuan/icm-w14-final/), [Final Project](https://editor.p5js.org/tuantinghuang/sketches/B2e-aS6Dt)
    * Sammy :) -- [Blog Post](https://sammy-ray-blog1.tumblr.com/post/670103189603893248/icm-final-vintage-art-generator), [Vintage Compy Art](https://editor.p5js.org/swankynels/sketches/S93hjOacg), [Full Scween](https://editor.p5js.org/swankynels/full/S93hjOacg)
