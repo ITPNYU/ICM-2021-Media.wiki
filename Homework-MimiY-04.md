@@ -24,6 +24,7 @@
    * Erin & Doris --[Final Project](https://editor.p5js.org/ddong819/sketches/Eo8ipOI0P), [Full Screen](https://editor.p5js.org/ddong819/full/Eo8ipOI0P)
    * Henry & Cynthia --[Final Project](https://editor.p5js.org/shuhao0218/sketches/xQemYT_7U), [Full Screen]
    * Chengbo -- [Final Project](https://editor.p5js.org/chengboxing/sketches/ClwHAUpum), [Full Screen](https://editor.p5js.org/chengboxing/full/ClwHAUpum)
+   * Tuan & Gabe -- [Final Project](https://editor.p5js.org/tuantinghuang/sketches/B2e-aS6Dt), [Tuan's Blog](https://wp.nyu.edu/tuan/icm-w14-final/)
 ***
 
 ## Week 12
