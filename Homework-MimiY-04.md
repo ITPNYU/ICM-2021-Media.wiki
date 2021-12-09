@@ -20,6 +20,7 @@
    * Persia -- [12-07-2021-ICM](https://peixian-wu.com/12-07-2021-ICM), [Final project- PX](https://editor.p5js.org/1375625397/sketches/-T4u_n1Wu), [Fullscreen](https://editor.p5js.org/1375625397/full/-T4u_n1Wu) I don't know why the music couldn't play automatically so the play should be started by mousePressed
    * Sarah --[Sarah's ICM Final ](https://wp.nyu.edu/tischschoolofthearts-sarahelix/icm-final-project/),[ICM final sketch ](https://editor.p5js.org/sarahelix/sketches/SEPk1cq2F), [Fullscreen](https://editor.p5js.org/sarahelix/full/SEPk1cq2F)
    * Lifei--[ICM Final ](https://lifeiwang.com/introduction-to-computational-media/magic-mirror),[ICM final sketch](https://editor.p5js.org/lifeiwww/sketches/yjnISABu5), [2player version](https://editor.p5js.org/lifeiwww/sketches/kpx0h3UvT),[fullscreen](https://editor.p5js.org/lifeiwww/full/yjnISABu5)
+   * Yiting --[Interactive Flow Field](https://yz7720.wixsite.com/website/post/interactive-flow-field-icm-final-project),[ICM final sketch ](https://editor.p5js.org/yz7720/sketches/Fnjn_QsBK), [Fullscreen](https://editor.p5js.org/yz7720/full/Fnjn_QsBK)
 ***
 
 ## Week 12
