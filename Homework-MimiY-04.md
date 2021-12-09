@@ -21,6 +21,7 @@
    * Sarah --[Sarah's ICM Final ](https://wp.nyu.edu/tischschoolofthearts-sarahelix/icm-final-project/),[ICM final sketch ](https://editor.p5js.org/sarahelix/sketches/SEPk1cq2F), [Fullscreen](https://editor.p5js.org/sarahelix/full/SEPk1cq2F)
    * Lifei--[ICM Final ](https://lifeiwang.com/introduction-to-computational-media/magic-mirror),[ICM final sketch](https://editor.p5js.org/lifeiwww/sketches/yjnISABu5), [2player version](https://editor.p5js.org/lifeiwww/sketches/kpx0h3UvT),[fullscreen](https://editor.p5js.org/lifeiwww/full/yjnISABu5)
    * Yiting --[Interactive Flow Field](https://yz7720.wixsite.com/website/post/interactive-flow-field-icm-final-project),[ICM final sketch ](https://editor.p5js.org/yz7720/sketches/Fnjn_QsBK), [Fullscreen](https://editor.p5js.org/yz7720/full/Fnjn_QsBK)
+   * Erin & Doris --[Final Project](https://editor.p5js.org/ddong819/sketches/Eo8ipOI0P), [Full Screen](https://editor.p5js.org/ddong819/full/Eo8ipOI0P)
 ***
 
 ## Week 12
