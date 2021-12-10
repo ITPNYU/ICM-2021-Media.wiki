@@ -8,7 +8,7 @@ ICM Section 07 • Meeting Mondays 12:20PM - 2:50PM ET in Room 410
 - [Week 11 • Nov 22 • Sound Synthesis](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-07#week-11--nov-22--sound-synthesis)
 - [Week 12 • Nov 29 • Text / Data / Final Project Proposals](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-07#week-12--nov-29--text--data--final-project-proposals)
 - [Week 13 • Dec 6 • Final Project User Testing](https://github.com/ITPNYU/ICM-2021-Media/wiki/Homework-Ellen-07#week-13--dec-6--final-project-user-testing)
-- Week 14 • Dec 13 • Final Project Presentations
+- [Week 14 • Dec 13 • Final Project Presentations]
 
 ---
 
@@ -247,3 +247,12 @@ Hsin-Chien Huang](https://www.youtube.com/watch?v=AvHYZO3yKD4) | [Joiners by Dav
   - [ICM Section 7 — Second Half (MEDIA)](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1218/22666/T_ITP/10)
 - FINAL PROJECT • Complete your final project, document it in a blog post, and prepare to share the project in class. Review the [Final Project Guidelines and Schedule](https://drive.google.com/drive/u/0/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF) for details.
     - [Submit your post here.](https://drive.google.com/drive/u/0/folders/1A9KlQlTVqH39NA6-7CAQOZaS0xMKnuAF)
+
+## Week 14 • Dec 13 • Final Project Presentations 🙌
+
+**In class:**
+- Welcome and general notes
+- Final project presentations
+- Complete course evaluations
+  - [ICM Section 7 — Full Semester (CODE + MEDIA)](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1218/22625/T_ITP/10) 
+  - [ICM Section 7 — Second Half (MEDIA)](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1218/22666/T_ITP/10)
