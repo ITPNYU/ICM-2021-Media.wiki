@@ -28,7 +28,7 @@
    * Sammy :) -- [Blog Post](https://sammy-ray-blog1.tumblr.com/post/670103189603893248/icm-final-vintage-art-generator), [Vintage Compy Art](https://editor.p5js.org/swankynels/sketches/S93hjOacg), [Full Scween](https://editor.p5js.org/swankynels/full/S93hjOacg)
    * Xuan -- [Final Project](https://editor.p5js.org/jh7679/sketches/mnzX2BoyS), [Full Screen](https://editor.p5js.org/jh7679/full/mnzX2BoyS)
    * Lynn -- [Final Project](https://editor.p5js.org/siyangBai/sketches/PhlYCsEdi), [Full Screen](https://editor.p5js.org/siyangBai/full/PhlYCsEdi)
-   * Addison & Sharan -- [AW blog](https://itpandmeaddisonworthington.wordpress.com/2021/12/09/icm-final-brick-breaker-a-half-built-wall/), [Half Built Brick Breaker - edit](https://editor.p5js.org/AddisonWorthington/sketches/m1HTc695h), [Full Screen](https://editor.p5js.org/AddisonWorthington/full/m1HTc695h), [Sharan's Blog](https://sharanmohanadoss.wordpress.com/blog/) [Updated Code](https://editor.p5js.org/sharandoss/sketches/RBdOaPL_4)
+   * Addison & Sharan -- [AW blog](https://itpandmeaddisonworthington.wordpress.com/2021/12/09/icm-final-brick-breaker-a-half-built-wall/), [Half Built Brick Breaker - edit](https://editor.p5js.org/AddisonWorthington/sketches/m1HTc695h), [Full Screen](https://editor.p5js.org/AddisonWorthington/full/m1HTc695h), [Sharan's Blog](https://sharanmohanadoss.wordpress.com/blog/), [Updated Code](https://editor.p5js.org/sharandoss/sketches/RBdOaPL_4)
  * Sophia -- [More Mirrors](https://editor.p5js.org/sophiambaker/sketches/LAKw37C9Q), [Fullscreen](https://editor.p5js.org/sophiambaker/full/LAKw37C9Q)
 * Rockey -- [Rainsticks](https://editor.p5js.org/rockeyhere/sketches/m1LWBX6lK),[Fullscreen](https://editor.p5js.org/rockeyhere/full/m1LWBX6lK)
 ***
