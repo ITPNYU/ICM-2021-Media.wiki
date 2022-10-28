@@ -18,7 +18,7 @@ I save all of my in-class p5js examples in the web editor. [You can see a full l
 
 Assignments are due *before class begins* each week. I want you to succeed. The material can sometimes be challenging. I'd still prefer that you turn in work that is unambitious or incomplete, rather than turn in work late.
 
-[Use this form](https://forms.gle/RsuYWCrjgWQ5Tjkm7) to turn in your homework assignments. Here's [the spreadsheet showing everyone's submissions](https://docs.google.com/spreadsheets/d/1hq8mr4OzJSEQINyM48sOFkgegyhhBSDYo-ZTlArslvU/edit?usp=sharing). If you have work you want to turn in that you don't want to share with everyone, let me know, and we can make alternative arrangements.
+[Use this form](https://forms.gle/yAuJiN3gAqXntkX49) to turn in your homework assignments. Here's [the spreadsheet showing everyone's submissions](https://docs.google.com/spreadsheets/d/1Cymu9QVrXp4xBBSa5bS5PEnin-e4g7vp9lEHPyXOdLM/edit?usp=sharing). If you have work you want to turn in that you don't want to share with everyone, let me know, and we can make alternative arrangements.
 
 ## Week 1: Images and pixels
 
@@ -29,9 +29,6 @@ Allison's notes:
 
 See also:
 
-* Chapter 7 in Getting Started with p5.js.
-* [p5.js sound tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
-* [p5.js video and pixels tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
 * [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
 * [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
 
@@ -47,7 +44,7 @@ Media used in class:
 
 ### Assignment
 
-First, [review curriculum material for next week](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/02_pixels.md).
+First, [review curriculum material for next week](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/02_pixels.md).
 
 Due in two weeks: Make a project that manipulates images or video on the pixel level. Some inspiration:
 
@@ -67,7 +64,7 @@ Due in two weeks: Make a project that manipulates images or video on the pixel l
 
 ### Assignment
 
-* [Review materials on sound for next week](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/03_sound.md)
+* [Review materials on sound for next week](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/03_sound.md)
 * Complete work on your assignment (see last week's description). Turn in with blog post.
 
 ## Week 3: Sound as media
@@ -95,7 +92,7 @@ Media used in class:
 
 ### Assignment
 
-First, [review curriculum material for next week](https://github.com/ITPNYU/ICM-2020-Media/blob/master/weeks/04_sound.md).
+First, [review curriculum material for next week](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/04_sound.md).
 
 Due in two weeks: Make a project that sequences, synthesizes or analyzes sound.
 
@@ -112,7 +109,7 @@ Other resources:
 
 ### Assignment
 
-Continue work on sound sketch (see previous week for brief), due next week. Also, [review curriculum material for next week](https://github.com/ITPNYU/ICM-2021-Media/blob/master/weeks/05_text.md) on strings and text.
+Continue work on sound sketch (see previous week for brief), due next week. Also, [review curriculum material for next week](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/05_text.md) on strings and text.
 
 ## Week 5: Text
 
